@@ -2,7 +2,7 @@
 
 1. Für die Rennen der nächsten Wochen offizielle Zeitpläne der Veranstalter suchen.
 2. In `data/<serie>.json` `start` (Ortszeit in `tz` des Events) und `minutes` eintragen, `estimated` auf `false`.
-   Die Klassiker in `klassiker.json` sind Kopien und müssen mitgeändert werden.
+   `klassiker.json` und `endurance.json` enthalten Kopien und müssen mitgeändert werden.
 3. Formel 1: Zeiten aus https://github.com/sportstimes/f1 (`_db/f1/<jahr>.json`, UTC) abgleichen.
 4. Verschobene oder abgesagte Termine anpassen. Offen zu prüfen:
    - ELMS Le Castellet (möglicherweise verlegt)
@@ -22,3 +22,4 @@
 11. 24h-Prolog (02.–04.04.): prüfen, ob es ein Qualifying gibt, und dann ergänzen.
 12. Klassiker-Titel: ohne Kalendernamen (`"prefix": false`), mit Ort im Feld `ort`.
 13. Beschreibungen kurz halten, Stichworte statt Sätze; in Titeln kein „Zeit geschätzt“ (das setzt build.py in die Beschreibung).
+14. Langstreckenrennen (mehrere Stunden) gehören in `endurance.json`, andere Klassiker (Dakar, Monaco) in `klassiker.json`.

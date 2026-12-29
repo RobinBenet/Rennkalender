@@ -6,7 +6,7 @@ Abo-Kalender für Apple Kalender: eine Datei pro Serie, Qualifyings und Rennen o
 
 Mac: Kalender → Ablage → Neues Kalenderabonnement, Adresse einfügen, als Ort **iCloud** wählen.
 iPhone: Kalender → Kalender → Hinzufügen → Kalenderabo hinzufügen.
-Der Kalender „Klassiker“ wiederholt Termine aus den Serien und ist optional.
+Die Kalender „Endurance Racing“ und „Klassiker“ wiederholen Termine aus den Serien und sind optional.
 
 **Formel 1**
 ```
@@ -75,6 +75,10 @@ https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/nls.ics
 **24h Nürburgring**
 ```
 https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/24h-nuerburgring.ics
+```
+**Endurance Racing**
+```
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/endurance.ics
 ```
 **Klassiker & Einzelevents**
 ```
