@@ -25,7 +25,8 @@
      "minutes": 1440,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Daytona, USA"
   },
   {
    "key": "igtc-bathurst",
@@ -47,7 +48,8 @@
      "minutes": 720,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Mount Panorama, Australien"
   },
   {
    "key": "imsa-r02",
@@ -69,7 +71,8 @@
      "minutes": 720,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Sebring, USA"
   },
   {
    "key": "24h-nuerburgring-n24",
@@ -98,7 +101,8 @@
      "minutes": 1440,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Nordschleife, Deutschland"
   },
   {
    "key": "wec-r5",
@@ -127,7 +131,8 @@
      "minutes": 1440,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Le Mans, Frankreich"
   },
   {
    "key": "gtwc-europe-r04",
@@ -156,7 +161,8 @@
      "minutes": 1440,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Spa-Francorchamps, Belgien"
   },
   {
    "key": "igtc-suzuka",
@@ -178,11 +184,12 @@
      "minutes": 390,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Suzuka, Japan"
   },
   {
    "key": "imsa-r11",
-   "name": "Petit Le Mans (10h)",
+   "name": "Petit Le Mans",
    "location": "Road Atlanta",
    "tz": "America/New_York",
    "sessions": [
@@ -200,11 +207,12 @@
      "minutes": 600,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Road Atlanta, USA"
   },
   {
    "key": "dakar-p",
-   "name": "Prolog",
+   "name": "Rallye Dakar · Prolog",
    "location": "Loulé – Loulé",
    "tz": "Europe/Lisbon",
    "sessions": [
@@ -219,7 +227,7 @@
   },
   {
    "key": "dakar-s12",
-   "name": "Etappe 12 (Finale)",
+   "name": "Rallye Dakar · Finale (Etappe 12)",
    "location": "Marrakesch – Marrakesch",
    "tz": "Africa/Casablanca",
    "sessions": [
@@ -268,7 +276,8 @@
     }
    ],
    "url": "https://www.servustv.com",
-   "info": "Österreich (Free-TV): live bei ServusTV, Stream bei ServusTV On: https://www.servustv.com\nDer Stream ist nur in Österreich abrufbar."
+   "info": "Österreich (Free-TV): live bei ServusTV, Stream bei ServusTV On: https://www.servustv.com\nDer Stream ist nur in Österreich abrufbar.",
+   "ort": "Monte-Carlo"
   },
   {
    "key": "bathurst1000",
@@ -290,7 +299,9 @@
      "minutes": 420,
      "estimated": true
     }
-   ]
+   ],
+   "ort": "Mount Panorama, Australien"
   }
- ]
+ ],
+ "prefix": false
 }

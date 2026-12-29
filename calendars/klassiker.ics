@@ -9,11 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:klassiker-2027-imsa-r01-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270128T191000Z
 DTEND:20270128T201000Z
-SUMMARY:Klassiker & Einzelevents · 24h Daytona · Qualifying (Zeit gesch
- ätzt)
+SUMMARY:24h Daytona (Daytona\, USA) · Qualifying (Zeit geschätzt)
 LOCATION:Daytona International Speedway
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -21,11 +20,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-imsa-r01-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270130T184000Z
 DTEND:20270131T184000Z
-SUMMARY:Klassiker & Einzelevents · 24h Daytona · Rennen (Zeit geschätz
- t)
+SUMMARY:24h Daytona (Daytona\, USA) · Rennen (Zeit geschätzt)
 LOCATION:Daytona International Speedway
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -33,11 +31,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-igtc-bathurst-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270213T020000Z
 DTEND:20270213T030000Z
-SUMMARY:Klassiker & Einzelevents · 12h Bathurst · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:12h Bathurst (Mount Panorama\, Australien) · Qualifying (Zeit ge
+ schätzt)
 LOCATION:Mount Panorama
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -45,11 +43,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-igtc-bathurst-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270213T184500Z
 DTEND:20270214T064500Z
-SUMMARY:Klassiker & Einzelevents · 12h Bathurst · Rennen (12h) (Zeit ge
- schätzt)
+SUMMARY:12h Bathurst (Mount Panorama\, Australien) · Rennen (12h) (Zeit 
+ geschätzt)
 LOCATION:Mount Panorama
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -57,11 +55,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-imsa-r02-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270319T142000Z
 DTEND:20270319T152000Z
-SUMMARY:Klassiker & Einzelevents · 12h Sebring · Qualifying (Zeit gesch
- ätzt)
+SUMMARY:12h Sebring (Sebring\, USA) · Qualifying (Zeit geschätzt)
 LOCATION:Sebring International Raceway
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -69,11 +66,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-imsa-r02-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270320T141000Z
 DTEND:20270321T021000Z
-SUMMARY:Klassiker & Einzelevents · 12h Sebring · Rennen (Zeit geschätz
- t)
+SUMMARY:12h Sebring (Sebring\, USA) · Rennen (Zeit geschätzt)
 LOCATION:Sebring International Raceway
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -81,11 +77,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-24h-nuerburgring-n24-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270527T180000Z
 DTEND:20270527T210000Z
-SUMMARY:Klassiker & Einzelevents · 24h Nürburgring · Qualifying (Zeit 
- geschätzt)
+SUMMARY:24h Nürburgring (Nordschleife\, Deutschland) · Qualifying (Zeit
+  geschätzt)
 LOCATION:Nürburgring Nordschleife
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -93,11 +89,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-24h-nuerburgring-n24-tq@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270528T113000Z
 DTEND:20270528T130000Z
-SUMMARY:Klassiker & Einzelevents · 24h Nürburgring · Top-Qualifying (Z
- eit geschätzt)
+SUMMARY:24h Nürburgring (Nordschleife\, Deutschland) · Top-Qualifying (
+ Zeit geschätzt)
 LOCATION:Nürburgring Nordschleife
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -105,11 +101,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-24h-nuerburgring-n24-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270529T130000Z
 DTEND:20270530T130000Z
-SUMMARY:Klassiker & Einzelevents · 24h Nürburgring · Rennen (24h) (Zei
- t geschätzt)
+SUMMARY:24h Nürburgring (Nordschleife\, Deutschland) · Rennen (24h) (Ze
+ it geschätzt)
 LOCATION:Nürburgring Nordschleife
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -117,11 +113,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-wec-r5-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270609T164500Z
 DTEND:20270609T174500Z
-SUMMARY:Klassiker & Einzelevents · 24h Le Mans · Qualifying (Zeit gesch
- ätzt)
+SUMMARY:24h Le Mans (Le Mans\, Frankreich) · Qualifying (Zeit geschätzt
+ )
 LOCATION:Circuit de la Sarthe
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -129,11 +125,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-wec-r5-hp@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270610T180000Z
 DTEND:20270610T190000Z
-SUMMARY:Klassiker & Einzelevents · 24h Le Mans · Hyperpole (Zeit gesch
- ätzt)
+SUMMARY:24h Le Mans (Le Mans\, Frankreich) · Hyperpole (Zeit geschätzt)
 LOCATION:Circuit de la Sarthe
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -141,11 +136,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-wec-r5-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270612T140000Z
 DTEND:20270613T140000Z
-SUMMARY:Klassiker & Einzelevents · 24h Le Mans · Rennen (24h) (Zeit ges
- chätzt)
+SUMMARY:24h Le Mans (Le Mans\, Frankreich) · Rennen (24h) (Zeit geschät
+ zt)
 LOCATION:Circuit de la Sarthe
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -153,34 +148,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-gtwc-europe-r04-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270624T180000Z
 DTEND:20270624T191000Z
-SUMMARY:Klassiker & Einzelevents · 24h Spa · Qualifying (Zeit geschätz
- t)
-LOCATION:Spa-Francorchamps
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:klassiker-2027-gtwc-europe-r04-sp@rennkalender
-DTSTAMP:20261229T172037Z
-DTSTART:20270625T150000Z
-DTEND:20270625T154500Z
-SUMMARY:Klassiker & Einzelevents · 24h Spa · Superpole (Zeit geschätzt
- )
-LOCATION:Spa-Francorchamps
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:klassiker-2027-gtwc-europe-r04-race@rennkalender
-DTSTAMP:20261229T172037Z
-DTSTART:20270626T143000Z
-DTEND:20270627T143000Z
-SUMMARY:Klassiker & Einzelevents · 24h Spa · Rennen (24h) (Zeit geschä
+SUMMARY:24h Spa (Spa-Francorchamps\, Belgien) · Qualifying (Zeit geschä
  tzt)
 LOCATION:Spa-Francorchamps
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
@@ -188,12 +159,35 @@ DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:klassiker-2027-gtwc-europe-r04-sp@rennkalender
+DTSTAMP:20261229T173105Z
+DTSTART:20270625T150000Z
+DTEND:20270625T154500Z
+SUMMARY:24h Spa (Spa-Francorchamps\, Belgien) · Superpole (Zeit geschät
+ zt)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klassiker-2027-gtwc-europe-r04-race@rennkalender
+DTSTAMP:20261229T173105Z
+DTSTART:20270626T143000Z
+DTEND:20270627T143000Z
+SUMMARY:24h Spa (Spa-Francorchamps\, Belgien) · Rennen (24h) (Zeit gesch
+ ätzt)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:klassiker-2027-igtc-suzuka-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270904T060000Z
 DTEND:20270904T070000Z
-SUMMARY:Klassiker & Einzelevents · Suzuka 1000 km · Qualifying (Zeit ge
- schätzt)
+SUMMARY:Suzuka 1000 km (Suzuka\, Japan) · Qualifying (Zeit geschätzt)
 LOCATION:Suzuka
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -201,11 +195,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-igtc-suzuka-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270905T030000Z
 DTEND:20270905T093000Z
-SUMMARY:Klassiker & Einzelevents · Suzuka 1000 km · Rennen (Zeit gesch
- ätzt)
+SUMMARY:Suzuka 1000 km (Suzuka\, Japan) · Rennen (Zeit geschätzt)
 LOCATION:Suzuka
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -213,11 +206,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-imsa-r11-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20271008T150000Z
 DTEND:20271008T160000Z
-SUMMARY:Klassiker & Einzelevents · Petit Le Mans (10h) · Qualifying (Ze
- it geschätzt)
+SUMMARY:Petit Le Mans (Road Atlanta\, USA) · Qualifying (Zeit geschätzt
+ )
 LOCATION:Road Atlanta
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -225,11 +218,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-imsa-r11-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20271009T161000Z
 DTEND:20271010T021000Z
-SUMMARY:Klassiker & Einzelevents · Petit Le Mans (10h) · Rennen (Zeit g
- eschätzt)
+SUMMARY:Petit Le Mans (Road Atlanta\, USA) · Rennen (Zeit geschätzt)
 LOCATION:Road Atlanta
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -237,11 +229,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-dakar-p-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270109T070000Z
 DTEND:20270109T150000Z
-SUMMARY:Klassiker & Einzelevents · Prolog · Loulé – Loulé (Zeit ges
- chätzt)
+SUMMARY:Rallye Dakar · Prolog · Loulé – Loulé (Zeit geschätzt)
 LOCATION:Loulé – Loulé
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -249,11 +240,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-dakar-s12-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270123T070000Z
 DTEND:20270123T150000Z
-SUMMARY:Klassiker & Einzelevents · Etappe 12 (Finale) · Marrakesch – 
- Marrakesch (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Finale (Etappe 12) · Marrakesch – Marrakesch (
+ Zeit geschätzt)
 LOCATION:Marrakesch – Marrakesch
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -261,10 +252,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-monaco-gp-sprintQualifying@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270604T143000Z
 DTEND:20270604T151500Z
-SUMMARY:Klassiker & Einzelevents · Monaco GP · Sprint-Qualifying
+SUMMARY:Monaco GP (Monte-Carlo) · Sprint-Qualifying
 LOCATION:Monte Carlo
 DESCRIPTION:Österreich (Free-TV): live bei ServusTV\, Stream bei ServusT
  V On: https://www.servustv.com\nDer Stream ist nur in Österreich abrufb
@@ -274,10 +265,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-monaco-gp-sprint@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270605T100000Z
 DTEND:20270605T110000Z
-SUMMARY:Klassiker & Einzelevents · Monaco GP · Sprint
+SUMMARY:Monaco GP (Monte-Carlo) · Sprint
 LOCATION:Monte Carlo
 DESCRIPTION:Österreich (Free-TV): live bei ServusTV\, Stream bei ServusT
  V On: https://www.servustv.com\nDer Stream ist nur in Österreich abrufb
@@ -287,10 +278,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-monaco-gp-qualifying@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270605T140000Z
 DTEND:20270605T150000Z
-SUMMARY:Klassiker & Einzelevents · Monaco GP · Qualifying
+SUMMARY:Monaco GP (Monte-Carlo) · Qualifying
 LOCATION:Monte Carlo
 DESCRIPTION:Österreich (Free-TV): live bei ServusTV\, Stream bei ServusT
  V On: https://www.servustv.com\nDer Stream ist nur in Österreich abrufb
@@ -300,10 +291,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-monaco-gp-gp@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20270606T130000Z
 DTEND:20270606T150000Z
-SUMMARY:Klassiker & Einzelevents · Monaco GP · Rennen
+SUMMARY:Monaco GP (Monte-Carlo) · Rennen
 LOCATION:Monte Carlo
 DESCRIPTION:Österreich (Free-TV): live bei ServusTV\, Stream bei ServusT
  V On: https://www.servustv.com\nDer Stream ist nur in Österreich abrufb
@@ -313,11 +304,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-bathurst1000-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20271008T050000Z
 DTEND:20271008T060000Z
-SUMMARY:Klassiker & Einzelevents · Bathurst 1000 · Qualifying (Zeit ges
- chätzt)
+SUMMARY:Bathurst 1000 (Mount Panorama\, Australien) · Qualifying (Zeit g
+ eschätzt)
 LOCATION:Mount Panorama
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.
@@ -325,11 +316,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:klassiker-2027-bathurst1000-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173105Z
 DTSTART:20271010T003000Z
 DTEND:20271010T073000Z
-SUMMARY:Klassiker & Einzelevents · Bathurst 1000 · Rennen (Zeit geschä
- tzt)
+SUMMARY:Bathurst 1000 (Mount Panorama\, Australien) · Rennen (Zeit gesch
+ ätzt)
 LOCATION:Mount Panorama
 DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
  lan.

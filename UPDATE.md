@@ -11,7 +11,8 @@
    - GT1: bisher keine Serie mit Kalender 2027 gefunden
 5. `key`-Werte und Dateinamen nie ändern, sonst entstehen doppelte Termine bzw. brechen Abos.
 6. Nur Qualifyings und Rennen (bei Rallyes die Etappen), keine Trainings, keine Ganztagestermine.
-7. Bewusst nicht enthalten, nicht aufnehmen: NASCAR, IndyCar (auch Indy 500), Formel E, Super GT.
+7. Bewusst nicht enthalten, nicht aufnehmen: NASCAR, IndyCar (auch Indy 500), Formel E, Super GT,
+   Formel 2, Formel 3, Supercars, Superbike-WM, BTCC, 24h Dubai, Porsche Supercup.
 8. Saison 2028 in dieselben Dateien eintragen, sobald Termine veröffentlicht sind (build.py und check.py
    erlauben beliebige Jahre; `key` bleibt gleich, die UID enthält das Jahr).
 9. Wenn sich Daten geändert haben: `python3 build.py`, `python3 check.py`, committen, pushen.
@@ -19,3 +20,4 @@
 10. `url` und `info` an den Events (Sender-Links) erhalten. Formel 1: Aufteilung ORF/ServusTV laut
     https://der.orf.at/unternehmen/aktuell/formel1_fahrplan104.html, für jede neue Saison neu prüfen.
 11. 24h-Prolog (02.–04.04.): prüfen, ob es ein Qualifying gibt, und dann ergänzen.
+12. Klassiker-Titel: ohne Kalendernamen (`"prefix": false`), mit Ort im Feld `ort`.

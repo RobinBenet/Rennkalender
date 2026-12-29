@@ -37,7 +37,8 @@ def build(path):
     for ev in data["events"]:
         for s in ev["sessions"]:
             year = s["start"][:4]
-            title = f"{data['name']} · {ev['name']} · {s['label']}"
+            name = ev["name"] + (f" ({ev['ort']})" if ev.get("ort") else "")
+            title = " · ".join(([data["name"]] if data.get("prefix", True) else []) + [name, s["label"]])
             start = dt.datetime.fromisoformat(s["start"]).replace(tzinfo=ZoneInfo(ev["tz"]))
             end = start.astimezone(UTC) + dt.timedelta(minutes=s["minutes"])
             when = [f"DTSTART:{stamp(start)}", f"DTEND:{stamp(end)}"]
