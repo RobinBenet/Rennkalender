@@ -9,149 +9,132 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dakar-2027-p-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270109T070000Z
 DTEND:20270109T150000Z
-SUMMARY:Rallye Dakar · Prolog · Loulé – Loulé (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Prolog · Loulé – Loulé
 LOCATION:Loulé – Loulé
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s01-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270110T070000Z
 DTEND:20270110T150000Z
-SUMMARY:Rallye Dakar · Etappe 1 · Loulé – Loulé (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 1 · Loulé – Loulé
 LOCATION:Loulé – Loulé
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s02-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270112T070000Z
 DTEND:20270112T150000Z
-SUMMARY:Rallye Dakar · Etappe 2 · Bouârfa – Bouârfa (Zeit geschätz
- t)
+SUMMARY:Rallye Dakar · Etappe 2 · Bouârfa – Bouârfa
 LOCATION:Bouârfa – Bouârfa
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s03-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270113T070000Z
 DTEND:20270113T150000Z
-SUMMARY:Rallye Dakar · Etappe 3 · Bouârfa – Bouârfa (Zeit geschätz
- t)
+SUMMARY:Rallye Dakar · Etappe 3 · Bouârfa – Bouârfa
 LOCATION:Bouârfa – Bouârfa
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s04-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270114T070000Z
 DTEND:20270114T150000Z
-SUMMARY:Rallye Dakar · Etappe 4 · Bouârfa – Zagora (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 4 · Bouârfa – Zagora
 LOCATION:Bouârfa – Zagora
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s05-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270115T070000Z
 DTEND:20270115T150000Z
-SUMMARY:Rallye Dakar · Etappe 5 · Zagora – Zagora (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 5 · Zagora – Zagora
 LOCATION:Zagora – Zagora
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s06-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270116T070000Z
 DTEND:20270116T150000Z
-SUMMARY:Rallye Dakar · Etappe 6 · Zagora – Agadir (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 6 · Zagora – Agadir
 LOCATION:Zagora – Agadir
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s07-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270118T070000Z
 DTEND:20270118T150000Z
-SUMMARY:Rallye Dakar · Etappe 7 · Agadir – Smara (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 7 · Agadir – Smara
 LOCATION:Agadir – Smara
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s08-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270119T070000Z
 DTEND:20270119T150000Z
-SUMMARY:Rallye Dakar · Etappe 8 · Smara – Refuge (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 8 · Smara – Refuge
 LOCATION:Smara – Refuge
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s09-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270120T070000Z
 DTEND:20270120T150000Z
-SUMMARY:Rallye Dakar · Etappe 9 · Refuge – Smara (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 9 · Refuge – Smara
 LOCATION:Refuge – Smara
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s10-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270121T070000Z
 DTEND:20270121T150000Z
-SUMMARY:Rallye Dakar · Etappe 10 · Smara – Smara (Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 10 · Smara – Smara
 LOCATION:Smara – Smara
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s11-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270122T070000Z
 DTEND:20270122T150000Z
-SUMMARY:Rallye Dakar · Etappe 11 · Smara – Marrakesch (Zeit geschätz
- t)
+SUMMARY:Rallye Dakar · Etappe 11 · Smara – Marrakesch
 LOCATION:Smara – Marrakesch
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-2027-s12-stage@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270123T070000Z
 DTEND:20270123T150000Z
-SUMMARY:Rallye Dakar · Etappe 12 (Finale) · Marrakesch – Marrakesch (
- Zeit geschätzt)
+SUMMARY:Rallye Dakar · Etappe 12 (Finale) · Marrakesch – Marrakesch
 LOCATION:Marrakesch – Marrakesch
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

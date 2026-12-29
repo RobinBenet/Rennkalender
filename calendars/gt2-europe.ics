@@ -9,228 +9,202 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:gt2-europe-2027-r1-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270417T073000Z
 DTEND:20270417T075000Z
-SUMMARY:GT2 European Series · Paul Ricard · Qualifying 1 (Zeit geschät
- zt)
+SUMMARY:GT2 European Series · Paul Ricard · Qualifying 1
 LOCATION:Paul Ricard
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r1-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270417T130000Z
 DTEND:20270417T135000Z
-SUMMARY:GT2 European Series · Paul Ricard · Rennen 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Paul Ricard · Rennen 1
 LOCATION:Paul Ricard
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r1-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270418T073000Z
 DTEND:20270418T075000Z
-SUMMARY:GT2 European Series · Paul Ricard · Qualifying 2 (Zeit geschät
- zt)
+SUMMARY:GT2 European Series · Paul Ricard · Qualifying 2
 LOCATION:Paul Ricard
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r1-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270418T100000Z
 DTEND:20270418T105000Z
-SUMMARY:GT2 European Series · Paul Ricard · Rennen 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Paul Ricard · Rennen 2
 LOCATION:Paul Ricard
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r2-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270522T073000Z
 DTEND:20270522T075000Z
-SUMMARY:GT2 European Series · Imola · Qualifying 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Imola · Qualifying 1
 LOCATION:Imola
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r2-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270522T130000Z
 DTEND:20270522T135000Z
-SUMMARY:GT2 European Series · Imola · Rennen 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Imola · Rennen 1
 LOCATION:Imola
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r2-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270523T073000Z
 DTEND:20270523T075000Z
-SUMMARY:GT2 European Series · Imola · Qualifying 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Imola · Qualifying 2
 LOCATION:Imola
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r2-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270523T100000Z
 DTEND:20270523T105000Z
-SUMMARY:GT2 European Series · Imola · Rennen 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Imola · Rennen 2
 LOCATION:Imola
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r3-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270717T073000Z
 DTEND:20270717T075000Z
-SUMMARY:GT2 European Series · Misano · Qualifying 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Misano · Qualifying 1
 LOCATION:Misano
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r3-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270717T130000Z
 DTEND:20270717T135000Z
-SUMMARY:GT2 European Series · Misano · Rennen 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Misano · Rennen 1
 LOCATION:Misano
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r3-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270718T073000Z
 DTEND:20270718T075000Z
-SUMMARY:GT2 European Series · Misano · Qualifying 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Misano · Qualifying 2
 LOCATION:Misano
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r3-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270718T100000Z
 DTEND:20270718T105000Z
-SUMMARY:GT2 European Series · Misano · Rennen 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Misano · Rennen 2
 LOCATION:Misano
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r4-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270828T073000Z
 DTEND:20270828T075000Z
-SUMMARY:GT2 European Series · Nürburgring · Qualifying 1 (Zeit geschä
- tzt)
+SUMMARY:GT2 European Series · Nürburgring · Qualifying 1
 LOCATION:Nürburgring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r4-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270828T130000Z
 DTEND:20270828T135000Z
-SUMMARY:GT2 European Series · Nürburgring · Rennen 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Nürburgring · Rennen 1
 LOCATION:Nürburgring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r4-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270829T073000Z
 DTEND:20270829T075000Z
-SUMMARY:GT2 European Series · Nürburgring · Qualifying 2 (Zeit geschä
- tzt)
+SUMMARY:GT2 European Series · Nürburgring · Qualifying 2
 LOCATION:Nürburgring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r4-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270829T100000Z
 DTEND:20270829T105000Z
-SUMMARY:GT2 European Series · Nürburgring · Rennen 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Nürburgring · Rennen 2
 LOCATION:Nürburgring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r5-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271002T073000Z
 DTEND:20271002T075000Z
-SUMMARY:GT2 European Series · Hungaroring · Qualifying 1 (Zeit geschät
- zt)
+SUMMARY:GT2 European Series · Hungaroring · Qualifying 1
 LOCATION:Hungaroring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r5-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271002T130000Z
 DTEND:20271002T135000Z
-SUMMARY:GT2 European Series · Hungaroring · Rennen 1 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Hungaroring · Rennen 1
 LOCATION:Hungaroring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r5-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271003T073000Z
 DTEND:20271003T075000Z
-SUMMARY:GT2 European Series · Hungaroring · Qualifying 2 (Zeit geschät
- zt)
+SUMMARY:GT2 European Series · Hungaroring · Qualifying 2
 LOCATION:Hungaroring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gt2-europe-2027-r5-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271003T100000Z
 DTEND:20271003T105000Z
-SUMMARY:GT2 European Series · Hungaroring · Rennen 2 (Zeit geschätzt)
+SUMMARY:GT2 European Series · Hungaroring · Rennen 2
 LOCATION:Hungaroring
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

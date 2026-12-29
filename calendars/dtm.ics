@@ -9,449 +9,353 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:dtm-2027-r1-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270424T074500Z
 DTEND:20270424T080500Z
-SUMMARY:DTM · Red Bull Ring · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Red Bull Ring · Qualifying 1
 LOCATION:Red Bull Ring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r1-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270424T113000Z
 DTEND:20270424T123000Z
-SUMMARY:DTM · Red Bull Ring · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Red Bull Ring · Rennen 1
 LOCATION:Red Bull Ring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r1-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270425T070000Z
 DTEND:20270425T072000Z
-SUMMARY:DTM · Red Bull Ring · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Red Bull Ring · Qualifying 2
 LOCATION:Red Bull Ring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r1-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270425T113000Z
 DTEND:20270425T123000Z
-SUMMARY:DTM · Red Bull Ring · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Red Bull Ring · Rennen 2
 LOCATION:Red Bull Ring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r2-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270508T074500Z
 DTEND:20270508T080500Z
-SUMMARY:DTM · Oschersleben · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Oschersleben · Qualifying 1
 LOCATION:Oschersleben
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r2-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270508T113000Z
 DTEND:20270508T123000Z
-SUMMARY:DTM · Oschersleben · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Oschersleben · Rennen 1
 LOCATION:Oschersleben
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r2-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270509T070000Z
 DTEND:20270509T072000Z
-SUMMARY:DTM · Oschersleben · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Oschersleben · Qualifying 2
 LOCATION:Oschersleben
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r2-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270509T113000Z
 DTEND:20270509T123000Z
-SUMMARY:DTM · Oschersleben · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Oschersleben · Rennen 2
 LOCATION:Oschersleben
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r3-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270619T074500Z
 DTEND:20270619T080500Z
-SUMMARY:DTM · Lausitzring · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Lausitzring · Qualifying 1
 LOCATION:Lausitzring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r3-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270619T113000Z
 DTEND:20270619T123000Z
-SUMMARY:DTM · Lausitzring · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Lausitzring · Rennen 1
 LOCATION:Lausitzring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r3-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270620T070000Z
 DTEND:20270620T072000Z
-SUMMARY:DTM · Lausitzring · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Lausitzring · Qualifying 2
 LOCATION:Lausitzring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r3-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270620T113000Z
 DTEND:20270620T123000Z
-SUMMARY:DTM · Lausitzring · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Lausitzring · Rennen 2
 LOCATION:Lausitzring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r4-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270703T074500Z
 DTEND:20270703T080500Z
-SUMMARY:DTM · Norisring · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Norisring · Qualifying 1
 LOCATION:Norisring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r4-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270703T113000Z
 DTEND:20270703T123000Z
-SUMMARY:DTM · Norisring · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Norisring · Rennen 1
 LOCATION:Norisring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r4-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270704T070000Z
 DTEND:20270704T072000Z
-SUMMARY:DTM · Norisring · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Norisring · Qualifying 2
 LOCATION:Norisring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r4-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270704T113000Z
 DTEND:20270704T123000Z
-SUMMARY:DTM · Norisring · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Norisring · Rennen 2
 LOCATION:Norisring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r5-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270807T074500Z
 DTEND:20270807T080500Z
-SUMMARY:DTM · Zandvoort · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Zandvoort · Qualifying 1
 LOCATION:Zandvoort
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r5-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270807T113000Z
 DTEND:20270807T123000Z
-SUMMARY:DTM · Zandvoort · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Zandvoort · Rennen 1
 LOCATION:Zandvoort
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r5-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270808T070000Z
 DTEND:20270808T072000Z
-SUMMARY:DTM · Zandvoort · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Zandvoort · Qualifying 2
 LOCATION:Zandvoort
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r5-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270808T113000Z
 DTEND:20270808T123000Z
-SUMMARY:DTM · Zandvoort · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Zandvoort · Rennen 2
 LOCATION:Zandvoort
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r6-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270821T074500Z
 DTEND:20270821T080500Z
-SUMMARY:DTM · Nürburgring · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Nürburgring · Qualifying 1
 LOCATION:Nürburgring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r6-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270821T113000Z
 DTEND:20270821T123000Z
-SUMMARY:DTM · Nürburgring · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Nürburgring · Rennen 1
 LOCATION:Nürburgring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r6-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270822T070000Z
 DTEND:20270822T072000Z
-SUMMARY:DTM · Nürburgring · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Nürburgring · Qualifying 2
 LOCATION:Nürburgring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r6-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270822T113000Z
 DTEND:20270822T123000Z
-SUMMARY:DTM · Nürburgring · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Nürburgring · Rennen 2
 LOCATION:Nürburgring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r7-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270925T074500Z
 DTEND:20270925T080500Z
-SUMMARY:DTM · Sachsenring · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Sachsenring · Qualifying 1
 LOCATION:Sachsenring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r7-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270925T113000Z
 DTEND:20270925T123000Z
-SUMMARY:DTM · Sachsenring · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Sachsenring · Rennen 1
 LOCATION:Sachsenring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r7-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270926T070000Z
 DTEND:20270926T072000Z
-SUMMARY:DTM · Sachsenring · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Sachsenring · Qualifying 2
 LOCATION:Sachsenring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r7-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270926T113000Z
 DTEND:20270926T123000Z
-SUMMARY:DTM · Sachsenring · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Sachsenring · Rennen 2
 LOCATION:Sachsenring
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r8-q1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271009T074500Z
 DTEND:20271009T080500Z
-SUMMARY:DTM · Hockenheim · Qualifying 1 (Zeit geschätzt)
+SUMMARY:DTM · Hockenheim · Qualifying 1
 LOCATION:Hockenheim
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r8-race1@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271009T113000Z
 DTEND:20271009T123000Z
-SUMMARY:DTM · Hockenheim · Rennen 1 (Zeit geschätzt)
+SUMMARY:DTM · Hockenheim · Rennen 1
 LOCATION:Hockenheim
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r8-q2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271010T070000Z
 DTEND:20271010T072000Z
-SUMMARY:DTM · Hockenheim · Qualifying 2 (Zeit geschätzt)
+SUMMARY:DTM · Hockenheim · Qualifying 2
 LOCATION:Hockenheim
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtm-2027-r8-race2@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271010T113000Z
 DTEND:20271010T123000Z
-SUMMARY:DTM · Hockenheim · Rennen 2 (Zeit geschätzt)
+SUMMARY:DTM · Hockenheim · Rennen 2
 LOCATION:Hockenheim
-DESCRIPTION:DTM-YouTube-Kanal: https://www.youtube.com/@DTM (englischer K
- ommentar\, je nach Land eingeschränkt)\nDeutschland: ProSieben und Joyn
- . Österreich: ServusTV.\nDie Uhrzeit ist eine Schätzung\, noch kein of
- fizieller Zeitplan.
+DESCRIPTION:Live: YouTube (DTM)\, ProSieben\, Joyn\nZeit geschätzt
 URL;VALUE=URI:https://www.youtube.com/@DTM
 TRANSP:TRANSPARENT
 END:VEVENT

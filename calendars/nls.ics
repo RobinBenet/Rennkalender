@@ -9,194 +9,162 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:nls-2027-nls1-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270320T073000Z
 DTEND:20270320T090000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 1 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 1 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls1-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270320T110000Z
 DTEND:20270320T150000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 1 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 1 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls2-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270417T063000Z
 DTEND:20270417T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 2 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 2 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls2-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270417T100000Z
 DTEND:20270417T140000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 2 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 2 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls3-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270703T063000Z
 DTEND:20270703T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 3 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 3 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls3-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270703T100000Z
 DTEND:20270703T140000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 3 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 3 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls4-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270807T063000Z
 DTEND:20270807T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 4 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 4 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls4-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270807T100000Z
 DTEND:20270807T160000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 4 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 4 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls5-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270911T063000Z
 DTEND:20270911T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 5 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 5 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls5-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270911T100000Z
 DTEND:20270911T140000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 5 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 5 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls6-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270912T063000Z
 DTEND:20270912T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 6 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 6 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls6-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270912T100000Z
 DTEND:20270912T140000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 6 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 6 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls7-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270925T063000Z
 DTEND:20270925T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 7 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 7 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls7-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20270925T100000Z
 DTEND:20270925T140000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 7 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 7 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls8-q@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271009T063000Z
 DTEND:20271009T080000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 8 · Qualifying (Zeit gesc
- hätzt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 8 · Qualifying
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nls-2027-nls8-race@rennkalender
-DTSTAMP:20261229T172037Z
+DTSTAMP:20261229T173321Z
 DTSTART:20271009T100000Z
 DTEND:20271009T140000Z
-SUMMARY:Nürburgring Langstrecken-Serie · NLS 8 · Rennen (Zeit geschät
- zt)
+SUMMARY:Nürburgring Langstrecken-Serie · NLS 8 · Rennen
 LOCATION:Nürburgring Nordschleife
-DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
- lan.
+DESCRIPTION:Zeit geschätzt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

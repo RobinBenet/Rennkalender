@@ -83,7 +83,7 @@ https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/klassik
 
 ## Hinweise
 
-Termine mit „(Zeit geschätzt)“ haben noch keinen offiziellen Zeitplan. Die Formel-1-Zeiten stammen aus
+Termine mit „Zeit geschätzt“ in der Beschreibung haben noch keinen offiziellen Zeitplan. Die Formel-1-Zeiten stammen aus
 [sportstimes/f1](https://github.com/sportstimes/f1) (MIT-Lizenz, siehe `LICENSE-sportstimes`).
 Formel 1 und DTM enthalten im Termin einen Link zum Sender bzw. YouTube-Kanal.
 

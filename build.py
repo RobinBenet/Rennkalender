@@ -42,18 +42,12 @@ def build(path):
             start = dt.datetime.fromisoformat(s["start"]).replace(tzinfo=ZoneInfo(ev["tz"]))
             end = start.astimezone(UTC) + dt.timedelta(minutes=s["minutes"])
             when = [f"DTSTART:{stamp(start)}", f"DTEND:{stamp(end)}"]
-            if s["estimated"]:
-                title += " (Zeit geschätzt)"
-                note = "Die Uhrzeit ist eine Schätzung, noch kein offizieller Zeitplan."
-            else:
-                note = "Uhrzeit laut Quelldaten."
             url = s.get("url") or ev.get("url")
             info = s.get("info") or ev.get("info")
-            if info:
-                note = info + "\n" + note
+            notes = [x for x in (info, "Zeit geschätzt" if s["estimated"] else None) if x]
             lines += ["BEGIN:VEVENT", f"UID:{path.stem}-{year}-{ev['key']}-{s['key']}@rennkalender",
                       f"DTSTAMP:{now}", *when, f"SUMMARY:{esc(title)}", f"LOCATION:{esc(ev['location'])}",
-                      f"DESCRIPTION:{esc(note)}", *([f"URL;VALUE=URI:{url}"] if url else []), "TRANSP:TRANSPARENT", "END:VEVENT"]
+                      *([f"DESCRIPTION:{esc(chr(10).join(notes))}"] if notes else []), *([f"URL;VALUE=URI:{url}"] if url else []), "TRANSP:TRANSPARENT", "END:VEVENT"]
             count += 1
     lines.append("END:VCALENDAR")
     out = ROOT / "calendars" / f"{path.stem}.ics"

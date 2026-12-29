@@ -21,3 +21,4 @@
     https://der.orf.at/unternehmen/aktuell/formel1_fahrplan104.html, für jede neue Saison neu prüfen.
 11. 24h-Prolog (02.–04.04.): prüfen, ob es ein Qualifying gibt, und dann ergänzen.
 12. Klassiker-Titel: ohne Kalendernamen (`"prefix": false`), mit Ort im Feld `ort`.
+13. Beschreibungen kurz halten, Stichworte statt Sätze; in Titeln kein „Zeit geschätzt“ (das setzt build.py in die Beschreibung).
