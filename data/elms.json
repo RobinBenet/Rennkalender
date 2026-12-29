@@ -1,0 +1,141 @@
+{
+ "name": "European Le Mans Series",
+ "sources": [
+  "https://sportscar365.com/?p=148565",
+  "https://bvmsports.com/2026/09/22/elms-news-2027-season-finale-moves-back-two-weeks/"
+ ],
+ "events": [
+  {
+   "key": "r1",
+   "name": "4h Barcelona",
+   "location": "Barcelona",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-03-13T14:30",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-03-14T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "name": "4h Le Castellet",
+   "location": "Le Castellet",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-01T14:30",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-05-02T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "name": "4h Imola",
+   "location": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-07-03T14:30",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-07-04T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "name": "4h Spa",
+   "location": "Spa",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-21T14:30",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-08-22T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "name": "4h Silverstone",
+   "location": "Silverstone",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-04T14:30",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-05T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "name": "4h Portimão",
+   "location": "Portimão",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-15T14:30",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-16T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

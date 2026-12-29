@@ -1,0 +1,305 @@
+{
+ "name": "GT World Challenge Europe",
+ "sources": [
+  "https://www.pitdebrief.com/?p=127340"
+ ],
+ "events": [
+  {
+   "key": "r01",
+   "name": "Paul Ricard (Endurance)",
+   "location": "Paul Ricard",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-17T10:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-04-17T18:00",
+     "minutes": 360,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Imola (Endurance)",
+   "location": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-23T10:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-05-23T15:00",
+     "minutes": 180,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Nürburgring (Endurance)",
+   "location": "Nürburgring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-29T10:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-08-29T15:00",
+     "minutes": 180,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Barcelona (Endurance)",
+   "location": "Barcelona",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-24T10:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-24T15:00",
+     "minutes": 180,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "24h Spa",
+   "location": "Spa-Francorchamps",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-06-24T20:00",
+     "minutes": 70,
+     "estimated": true
+    },
+    {
+     "key": "sp",
+     "label": "Superpole",
+     "start": "2027-06-25T17:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-06-26T16:30",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Brands Hatch (Sprint)",
+   "location": "Brands Hatch",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-05-01T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-05-01T14:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-05-02T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-05-02T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Misano (Sprint)",
+   "location": "Misano",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-07-17T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-07-17T14:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-07-18T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-07-18T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Magny-Cours (Sprint)",
+   "location": "Magny-Cours",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-07-31T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-07-31T14:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-08-01T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-08-01T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Zandvoort (Sprint)",
+   "location": "Zandvoort",
+   "tz": "Europe/Amsterdam",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-09-18T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-09-18T14:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-09-19T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-09-19T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "Hungaroring (Sprint)",
+   "location": "Hungaroring",
+   "tz": "Europe/Budapest",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-10-02T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-10-02T14:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-10-03T10:00",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-10-03T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

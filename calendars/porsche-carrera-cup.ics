@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Porsche Carrera Cup Deutschland
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r1-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270409T144000Z
+DTEND:20270409T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Imola · Qualifying (Zeit gesc
+ hätzt)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r1-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270410T085000Z
+DTEND:20270410T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Imola · Rennen 1 (Zeit gesch
+ ätzt)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r1-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270411T103000Z
+DTEND:20270411T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Imola · Rennen 2 (Zeit gesch
+ ätzt)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r2-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270423T144000Z
+DTEND:20270423T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Red Bull Ring · Qualifying (Z
+ eit geschätzt)
+LOCATION:Red Bull Ring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r2-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270424T085000Z
+DTEND:20270424T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Red Bull Ring · Rennen 1 (Zei
+ t geschätzt)
+LOCATION:Red Bull Ring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r2-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270425T103000Z
+DTEND:20270425T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Red Bull Ring · Rennen 2 (Zei
+ t geschätzt)
+LOCATION:Red Bull Ring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r3-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270702T144000Z
+DTEND:20270702T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Norisring · Qualifying (Zeit 
+ geschätzt)
+LOCATION:Norisring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r3-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270703T085000Z
+DTEND:20270703T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Norisring · Rennen 1 (Zeit ge
+ schätzt)
+LOCATION:Norisring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r3-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270704T103000Z
+DTEND:20270704T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Norisring · Rennen 2 (Zeit ge
+ schätzt)
+LOCATION:Norisring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r4-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270806T144000Z
+DTEND:20270806T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Zandvoort · Qualifying (Zeit 
+ geschätzt)
+LOCATION:Zandvoort
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r4-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270807T085000Z
+DTEND:20270807T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Zandvoort · Rennen 1 (Zeit ge
+ schätzt)
+LOCATION:Zandvoort
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r4-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270808T103000Z
+DTEND:20270808T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Zandvoort · Rennen 2 (Zeit ge
+ schätzt)
+LOCATION:Zandvoort
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r5-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270820T144000Z
+DTEND:20270820T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Nürburgring · Qualifying (Ze
+ it geschätzt)
+LOCATION:Nürburgring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r5-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270821T085000Z
+DTEND:20270821T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Nürburgring · Rennen 1 (Zeit
+  geschätzt)
+LOCATION:Nürburgring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r5-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270822T103000Z
+DTEND:20270822T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Nürburgring · Rennen 2 (Zeit
+  geschätzt)
+LOCATION:Nürburgring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r6-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270917T144000Z
+DTEND:20270917T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Monza · Qualifying (Zeit gesc
+ hätzt)
+LOCATION:Monza
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r6-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270918T085000Z
+DTEND:20270918T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Monza · Rennen 1 (Zeit gesch
+ ätzt)
+LOCATION:Monza
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r6-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270919T103000Z
+DTEND:20270919T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Monza · Rennen 2 (Zeit gesch
+ ätzt)
+LOCATION:Monza
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r7-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270924T144000Z
+DTEND:20270924T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Sachsenring · Qualifying (Zei
+ t geschätzt)
+LOCATION:Sachsenring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r7-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270925T085000Z
+DTEND:20270925T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Sachsenring · Rennen 1 (Zeit 
+ geschätzt)
+LOCATION:Sachsenring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r7-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270926T103000Z
+DTEND:20270926T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Sachsenring · Rennen 2 (Zeit 
+ geschätzt)
+LOCATION:Sachsenring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r8-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271008T144000Z
+DTEND:20271008T151500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Hockenheim · Qualifying (Zeit
+  geschätzt)
+LOCATION:Hockenheim
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r8-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271009T085000Z
+DTEND:20271009T092500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Hockenheim · Rennen 1 (Zeit g
+ eschätzt)
+LOCATION:Hockenheim
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:porsche-carrera-cup-2027-r8-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271010T103000Z
+DTEND:20271010T110500Z
+SUMMARY:Porsche Carrera Cup Deutschland · Hockenheim · Rennen 2 (Zeit g
+ eschätzt)
+LOCATION:Hockenheim
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+# Wöchentliche Aktualisierung
+
+1. Für die Rennen der nächsten Wochen offizielle Zeitpläne der Veranstalter suchen.
+2. In `data/<serie>.json` `start` (Ortszeit in `tz` des Events) und `minutes` eintragen, `estimated` auf `false`.
+   Die Klassiker in `klassiker.json` sind Kopien und müssen mitgeändert werden.
+3. Formel 1: Zeiten aus https://github.com/sportstimes/f1 (`_db/f1/<jahr>.json`, UTC) abgleichen.
+4. Verschobene oder abgesagte Termine anpassen. Offen zu prüfen:
+   - ELMS Le Castellet (möglicherweise verlegt)
+   - Le Mans Cup Portimão (ELMS wurde auf den 16.10. verlegt, der Cup steht noch auf dem 02.10.)
+   - Porsche Sprint Challenge: offizieller Kalender; Zandvoort ist aus einem Reiseangebot abgeleitet
+   - GT1: bisher keine Serie mit Kalender 2027 gefunden
+5. `key`-Werte und Dateinamen nie ändern, sonst entstehen doppelte Termine bzw. brechen Abos.
+6. Nur Qualifyings und Rennen (bei Rallyes die Etappen), keine Trainings, keine Ganztagestermine.
+7. Bewusst nicht enthalten, nicht aufnehmen: NASCAR, IndyCar (auch Indy 500), Formel E, Super GT.
+8. Saison 2028 in dieselben Dateien eintragen, sobald Termine veröffentlicht sind (build.py und check.py
+   erlauben beliebige Jahre; `key` bleibt gleich, die UID enthält das Jahr).
+9. Wenn sich Daten geändert haben: `python3 build.py`, `python3 check.py`, committen, pushen.
+   Ohne Änderung nichts committen.

@@ -1,0 +1,203 @@
+{
+ "name": "Rallye Dakar",
+ "sources": [
+  "https://www.autoguide.com/auto/dakar-relocates-to-portugal-and-morocco-for-2027-44641459"
+ ],
+ "events": [
+  {
+   "key": "p",
+   "name": "Prolog",
+   "location": "Loulé – Loulé",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Loulé – Loulé",
+     "start": "2027-01-09T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s01",
+   "name": "Etappe 1",
+   "location": "Loulé – Loulé",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Loulé – Loulé",
+     "start": "2027-01-10T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s02",
+   "name": "Etappe 2",
+   "location": "Bouârfa – Bouârfa",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Bouârfa – Bouârfa",
+     "start": "2027-01-12T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s03",
+   "name": "Etappe 3",
+   "location": "Bouârfa – Bouârfa",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Bouârfa – Bouârfa",
+     "start": "2027-01-13T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s04",
+   "name": "Etappe 4",
+   "location": "Bouârfa – Zagora",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Bouârfa – Zagora",
+     "start": "2027-01-14T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s05",
+   "name": "Etappe 5",
+   "location": "Zagora – Zagora",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Zagora – Zagora",
+     "start": "2027-01-15T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s06",
+   "name": "Etappe 6",
+   "location": "Zagora – Agadir",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Zagora – Agadir",
+     "start": "2027-01-16T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s07",
+   "name": "Etappe 7",
+   "location": "Agadir – Smara",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Agadir – Smara",
+     "start": "2027-01-18T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s08",
+   "name": "Etappe 8",
+   "location": "Smara – Refuge",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Smara – Refuge",
+     "start": "2027-01-19T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s09",
+   "name": "Etappe 9",
+   "location": "Refuge – Smara",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Refuge – Smara",
+     "start": "2027-01-20T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s10",
+   "name": "Etappe 10",
+   "location": "Smara – Smara",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Smara – Smara",
+     "start": "2027-01-21T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s11",
+   "name": "Etappe 11",
+   "location": "Smara – Marrakesch",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Smara – Marrakesch",
+     "start": "2027-01-22T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "s12",
+   "name": "Etappe 12 (Finale)",
+   "location": "Marrakesch – Marrakesch",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Marrakesch – Marrakesch",
+     "start": "2027-01-23T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

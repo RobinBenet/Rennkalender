@@ -1,0 +1,548 @@
+{
+ "name": "Rallye-WM",
+ "sources": [
+  "https://rtrsports.com/en/blog/wrc-calendar-2027/"
+ ],
+ "events": [
+  {
+   "key": "r01",
+   "name": "Rallye Monte-Carlo",
+   "location": "Monaco / Frankreich",
+   "tz": "Europe/Monaco",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-01-22T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-01-23T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-01-24T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-01-24T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "Rallye Schweden",
+   "location": "Schweden",
+   "tz": "Europe/Stockholm",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-02-19T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-02-20T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-02-21T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-02-21T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "Safari-Rallye Kenia",
+   "location": "Kenia",
+   "tz": "Africa/Nairobi",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-03-19T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-03-20T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-03-21T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-03-21T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "Rallye Kroatien",
+   "location": "Kroatien",
+   "tz": "Europe/Zagreb",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-04-09T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-04-10T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-04-11T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-04-11T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "Rallye Islas Canarias",
+   "location": "Kanaren",
+   "tz": "Atlantic/Canary",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-05-07T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-05-08T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-05-09T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-05-09T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "Rallye Japan",
+   "location": "Japan",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-06-04T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-06-05T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-06-06T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-06-06T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "Akropolis-Rallye",
+   "location": "Griechenland",
+   "tz": "Europe/Athens",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-06-25T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-06-26T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-06-27T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-06-27T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "Rallye Italien",
+   "location": "Rom / Latium",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-07-09T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-07-10T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-07-11T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-07-11T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "Rallye Estland",
+   "location": "Estland",
+   "tz": "Europe/Tallinn",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-07-23T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-07-24T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-07-25T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-07-25T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "Rallye Finnland",
+   "location": "Finnland",
+   "tz": "Europe/Helsinki",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-07-30T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-07-31T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-08-01T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-08-01T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r11",
+   "name": "Rallye USA",
+   "location": "USA",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-08-27T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-08-28T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-08-29T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-08-29T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r12",
+   "name": "Rallye Schottland",
+   "location": "Schottland",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-10-01T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-10-02T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-10-03T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-10-03T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r13",
+   "name": "Rallye Paraguay",
+   "location": "Paraguay",
+   "tz": "America/Asuncion",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-10-22T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-10-23T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-10-24T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-10-24T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r14",
+   "name": "Rallye Chile",
+   "location": "Chile",
+   "tz": "America/Santiago",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-11-05T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-11-06T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-11-07T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-11-07T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r15",
+   "name": "Rallye Saudi-Arabien",
+   "location": "Saudi-Arabien",
+   "tz": "Asia/Riyadh",
+   "sessions": [
+    {
+     "key": "fri",
+     "label": "Etappe Freitag",
+     "start": "2027-11-26T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sat",
+     "label": "Etappe Samstag",
+     "start": "2027-11-27T08:00",
+     "minutes": 600,
+     "estimated": true
+    },
+    {
+     "key": "sun",
+     "label": "Etappe Sonntag",
+     "start": "2027-11-28T08:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "ps",
+     "label": "Power Stage",
+     "start": "2027-11-28T13:15",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

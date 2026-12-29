@@ -1,0 +1,66 @@
+{
+ "name": "24h Nürburgring",
+ "sources": [
+  "https://www.speedweek.com/en/a/sportscar/new-adac-24h-nuerburgring-series-planned-for-the-2027-season"
+ ],
+ "events": [
+  {
+   "key": "qualifiers",
+   "name": "24h Qualifiers",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-01T09:00",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-05-01T16:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-05-02T13:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "n24",
+   "name": "24h Nürburgring",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying",
+     "start": "2027-05-27T20:00",
+     "minutes": 180,
+     "estimated": true
+    },
+    {
+     "key": "tq",
+     "label": "Top-Qualifying",
+     "start": "2027-05-28T13:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-05-29T15:00",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

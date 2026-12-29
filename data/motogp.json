@@ -1,0 +1,646 @@
+{
+ "name": "MotoGP",
+ "sources": [
+  "https://www.cyclenews.com/2026/09/article/2027-fim-motogp-world-championship-calendar/"
+ ],
+ "events": [
+  {
+   "key": "r01",
+   "name": "GP Thailand",
+   "location": "Thailand",
+   "tz": "Asia/Bangkok",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-03-06T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-03-06T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-03-07T15:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r02",
+   "name": "GP Katar",
+   "location": "Katar",
+   "tz": "Asia/Qatar",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-03-13T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-03-13T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-03-14T20:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r03",
+   "name": "GP Brasilien",
+   "location": "Brasilien",
+   "tz": "America/Sao_Paulo",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-03T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-04-03T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-04-04T15:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r04",
+   "name": "GP Argentinien",
+   "location": "Argentinien",
+   "tz": "America/Argentina/Buenos_Aires",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-10T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-04-10T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-04-11T15:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r05",
+   "name": "GP USA (Austin)",
+   "location": "USA (Austin)",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-24T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-04-24T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-04-25T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r06",
+   "name": "GP Jerez",
+   "location": "Jerez",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-08T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-05-08T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-05-09T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r07",
+   "name": "GP Le Mans",
+   "location": "Le Mans",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-15T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-05-15T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-05-16T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r08",
+   "name": "GP Mugello",
+   "location": "Mugello",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-29T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-05-29T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-05-30T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r09",
+   "name": "GP Barcelona",
+   "location": "Barcelona",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-06-12T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-06-12T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-06-13T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r10",
+   "name": "GP Assen",
+   "location": "Assen",
+   "tz": "Europe/Amsterdam",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-06-26T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-06-26T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-06-27T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r11",
+   "name": "GP Sachsenring",
+   "location": "Sachsenring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-07-10T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-07-10T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-07-11T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r12",
+   "name": "GP Brünn",
+   "location": "Brünn",
+   "tz": "Europe/Prague",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-07-17T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-07-17T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-07-18T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r13",
+   "name": "GP Silverstone",
+   "location": "Silverstone",
+   "tz": "Europe/London",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-14T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-08-14T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-08-15T13:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r14",
+   "name": "GP Österreich",
+   "location": "Österreich",
+   "tz": "Europe/Vienna",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-28T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-08-28T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-08-29T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r15",
+   "name": "GP Misano",
+   "location": "Misano",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-11T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-09-11T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-12T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r16",
+   "name": "GP Aragón",
+   "location": "Aragón",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-18T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-09-18T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-19T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r17",
+   "name": "GP Portugal",
+   "location": "Portugal",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-02T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-10-02T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-03T13:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r18",
+   "name": "GP Japan",
+   "location": "Japan",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-16T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-10-16T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-17T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r19",
+   "name": "GP Malaysia",
+   "location": "Malaysia",
+   "tz": "Asia/Kuala_Lumpur",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-23T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-10-23T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-24T15:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r20",
+   "name": "GP Indonesien",
+   "location": "Indonesien",
+   "tz": "Asia/Makassar",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-30T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-10-30T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-31T15:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r21",
+   "name": "GP Australien",
+   "location": "Australien",
+   "tz": "Australia/Adelaide",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-11-13T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-11-13T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-11-14T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r22",
+   "name": "GP Valencia",
+   "location": "Valencia",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-11-27T10:50",
+     "minutes": 40,
+     "estimated": true
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-11-27T15:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-11-28T14:00",
+     "minutes": 60,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

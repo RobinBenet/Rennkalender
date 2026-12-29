@@ -1,0 +1,294 @@
+{
+ "name": "Klassiker & Einzelevents",
+ "sources": [
+  "https://racer.com/2026/10/30/dakar-rally-set-for-portugal-to-morocco-route-in-2027",
+  "https://racer.com/2026/11/05/return-of-phillip-island-darwin-night-race-headline-2027-supercars-calendar"
+ ],
+ "events": [
+  {
+   "key": "imsa-r01",
+   "name": "24h Daytona",
+   "location": "Daytona International Speedway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-01-28T14:10",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-01-30T13:40",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "igtc-bathurst",
+   "name": "12h Bathurst",
+   "location": "Mount Panorama",
+   "tz": "Australia/Sydney",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-02-13T13:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (12h)",
+     "start": "2027-02-14T05:45",
+     "minutes": 720,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "imsa-r02",
+   "name": "12h Sebring",
+   "location": "Sebring International Raceway",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-03-19T10:20",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-03-20T10:10",
+     "minutes": 720,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "24h-nuerburgring-n24",
+   "name": "24h Nürburgring",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying",
+     "start": "2027-05-27T20:00",
+     "minutes": 180,
+     "estimated": true
+    },
+    {
+     "key": "tq",
+     "label": "Top-Qualifying",
+     "start": "2027-05-28T13:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-05-29T15:00",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "wec-r5",
+   "name": "24h Le Mans",
+   "location": "Circuit de la Sarthe",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-06-09T18:45",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "hp",
+     "label": "Hyperpole",
+     "start": "2027-06-10T20:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-06-12T16:00",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "gtwc-europe-r04",
+   "name": "24h Spa",
+   "location": "Spa-Francorchamps",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-06-24T20:00",
+     "minutes": 70,
+     "estimated": true
+    },
+    {
+     "key": "sp",
+     "label": "Superpole",
+     "start": "2027-06-25T17:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-06-26T16:30",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "igtc-suzuka",
+   "name": "Suzuka 1000 km",
+   "location": "Suzuka",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-04T15:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-05T12:00",
+     "minutes": 390,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "imsa-r11",
+   "name": "Petit Le Mans (10h)",
+   "location": "Road Atlanta",
+   "tz": "America/New_York",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-08T11:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-09T12:10",
+     "minutes": 600,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "dakar-p",
+   "name": "Prolog",
+   "location": "Loulé – Loulé",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Loulé – Loulé",
+     "start": "2027-01-09T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "dakar-s12",
+   "name": "Etappe 12 (Finale)",
+   "location": "Marrakesch – Marrakesch",
+   "tz": "Africa/Casablanca",
+   "sessions": [
+    {
+     "key": "stage",
+     "label": "Marrakesch – Marrakesch",
+     "start": "2027-01-23T07:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "monaco-gp",
+   "name": "Monaco GP",
+   "location": "Monte Carlo",
+   "tz": "UTC",
+   "sessions": [
+    {
+     "key": "sprintQualifying",
+     "label": "Sprint-Qualifying",
+     "start": "2027-06-04T14:30:00",
+     "minutes": 45,
+     "estimated": false
+    },
+    {
+     "key": "sprint",
+     "label": "Sprint",
+     "start": "2027-06-05T10:00:00",
+     "minutes": 60,
+     "estimated": false
+    },
+    {
+     "key": "qualifying",
+     "label": "Qualifying",
+     "start": "2027-06-05T14:00:00",
+     "minutes": 60,
+     "estimated": false
+    },
+    {
+     "key": "gp",
+     "label": "Rennen",
+     "start": "2027-06-06T13:00:00",
+     "minutes": 120,
+     "estimated": false
+    }
+   ]
+  },
+  {
+   "key": "bathurst1000",
+   "name": "Bathurst 1000",
+   "location": "Mount Panorama",
+   "tz": "Australia/Sydney",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-08T16:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-10T11:30",
+     "minutes": 420,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

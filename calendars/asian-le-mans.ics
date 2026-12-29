@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Asian Le Mans Series
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:asian-le-mans-2027-jerez-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270116T083000Z
+DTEND:20270116T091500Z
+SUMMARY:Asian Le Mans Series · 4h Jerez · Qualifying (Zeit geschätzt)
+LOCATION:Jerez
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-2027-jerez-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270116T123000Z
+DTEND:20270116T163000Z
+SUMMARY:Asian Le Mans Series · 4h Jerez · Rennen 1 (Zeit geschätzt)
+LOCATION:Jerez
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-2027-jerez-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270117T110000Z
+DTEND:20270117T150000Z
+SUMMARY:Asian Le Mans Series · 4h Jerez · Rennen 2 (Zeit geschätzt)
+LOCATION:Jerez
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-2027-portimao-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270220T093000Z
+DTEND:20270220T101500Z
+SUMMARY:Asian Le Mans Series · 4h Portimão · Qualifying (Zeit geschät
+ zt)
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-2027-portimao-race1@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270220T133000Z
+DTEND:20270220T173000Z
+SUMMARY:Asian Le Mans Series · 4h Portimão · Rennen 1 (Zeit geschätzt
+ )
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asian-le-mans-2027-portimao-race2@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270221T120000Z
+DTEND:20270221T160000Z
+SUMMARY:Asian Le Mans Series · 4h Portimão · Rennen 2 (Zeit geschätzt
+ )
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

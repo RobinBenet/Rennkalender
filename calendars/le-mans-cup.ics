@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Michelin Le Mans Cup
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r1-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270313T083000Z
+DTEND:20270313T085000Z
+SUMMARY:Michelin Le Mans Cup · Barcelona · Qualifying (Zeit geschätzt)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r1-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270313T140000Z
+DTEND:20270313T155000Z
+SUMMARY:Michelin Le Mans Cup · Barcelona · Rennen (Zeit geschätzt)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r2-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270501T073000Z
+DTEND:20270501T075000Z
+SUMMARY:Michelin Le Mans Cup · Le Castellet · Qualifying (Zeit geschät
+ zt)
+LOCATION:Le Castellet
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r2-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270501T130000Z
+DTEND:20270501T145000Z
+SUMMARY:Michelin Le Mans Cup · Le Castellet · Rennen (Zeit geschätzt)
+LOCATION:Le Castellet
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r3-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270611T073000Z
+DTEND:20270611T075000Z
+SUMMARY:Michelin Le Mans Cup · Road to Le Mans · Qualifying (Zeit gesch
+ ätzt)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r3-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270611T130000Z
+DTEND:20270611T145000Z
+SUMMARY:Michelin Le Mans Cup · Road to Le Mans · Rennen (Zeit geschätz
+ t)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r4-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270821T073000Z
+DTEND:20270821T075000Z
+SUMMARY:Michelin Le Mans Cup · Spa · Qualifying (Zeit geschätzt)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r4-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270821T130000Z
+DTEND:20270821T145000Z
+SUMMARY:Michelin Le Mans Cup · Spa · Rennen (Zeit geschätzt)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r5-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270904T083000Z
+DTEND:20270904T085000Z
+SUMMARY:Michelin Le Mans Cup · Silverstone · Qualifying (Zeit geschätz
+ t)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r5-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270904T140000Z
+DTEND:20270904T155000Z
+SUMMARY:Michelin Le Mans Cup · Silverstone · Rennen (Zeit geschätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r6-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271002T083000Z
+DTEND:20271002T085000Z
+SUMMARY:Michelin Le Mans Cup · Portimão (Termin unsicher) · Qualifying
+  (Zeit geschätzt)
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:le-mans-cup-2027-r6-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271002T140000Z
+DTEND:20271002T155000Z
+SUMMARY:Michelin Le Mans Cup · Portimão (Termin unsicher) · Rennen (Ze
+ it geschätzt)
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

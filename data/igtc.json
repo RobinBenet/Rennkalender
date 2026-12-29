@@ -1,0 +1,118 @@
+{
+ "name": "Intercontinental GT Challenge",
+ "sources": [
+  "https://sportscar365.com/?p=147621"
+ ],
+ "events": [
+  {
+   "key": "bathurst",
+   "name": "12h Bathurst",
+   "location": "Mount Panorama",
+   "tz": "Australia/Sydney",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-02-13T13:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (12h)",
+     "start": "2027-02-14T05:45",
+     "minutes": 720,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "texas",
+   "name": "Texas 8 Hour",
+   "location": "Circuit of the Americas",
+   "tz": "America/Chicago",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-05-07T15:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (8h)",
+     "start": "2027-05-08T13:00",
+     "minutes": 480,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "n24",
+   "name": "24h Nürburgring",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Top-Qualifying",
+     "start": "2027-05-28T13:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-05-29T15:00",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "spa24",
+   "name": "24h Spa",
+   "location": "Spa-Francorchamps",
+   "tz": "Europe/Brussels",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Superpole",
+     "start": "2027-06-25T17:00",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen (24h)",
+     "start": "2027-06-26T16:30",
+     "minutes": 1440,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "suzuka",
+   "name": "Suzuka 1000 km",
+   "location": "Suzuka",
+   "tz": "Asia/Tokyo",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-04T15:00",
+     "minutes": 60,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-05T12:00",
+     "minutes": 390,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "name": "Nürburgring Langstrecken-Serie",
+ "sources": [
+  "https://www.speedweek.com/en/a/sportscar/nuerburgring-endurance-series-2027-eight-race-dates"
+ ],
+ "events": [
+  {
+   "key": "nls1",
+   "name": "NLS 1",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-03-20T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-03-20T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls2",
+   "name": "NLS 2",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-17T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-04-17T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls3",
+   "name": "NLS 3",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-07-03T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-07-03T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls4",
+   "name": "NLS 4",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-07T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-08-07T12:00",
+     "minutes": 360,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls5",
+   "name": "NLS 5",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-11T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-11T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls6",
+   "name": "NLS 6",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-12T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-12T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls7",
+   "name": "NLS 7",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-25T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-09-25T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "nls8",
+   "name": "NLS 8",
+   "location": "Nürburgring Nordschleife",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-09T08:30",
+     "minutes": 90,
+     "estimated": true
+    },
+    {
+     "key": "race",
+     "label": "Rennen",
+     "start": "2027-10-09T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

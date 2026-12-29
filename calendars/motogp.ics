@@ -1,0 +1,736 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:MotoGP
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:motogp-2027-r01-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270306T035000Z
+DTEND:20270306T043000Z
+SUMMARY:MotoGP · GP Thailand · Qualifying (Zeit geschätzt)
+LOCATION:Thailand
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r01-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270306T080000Z
+DTEND:20270306T084500Z
+SUMMARY:MotoGP · GP Thailand · Sprint (Zeit geschätzt)
+LOCATION:Thailand
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r01-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270307T080000Z
+DTEND:20270307T090000Z
+SUMMARY:MotoGP · GP Thailand · Rennen (Zeit geschätzt)
+LOCATION:Thailand
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r02-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270313T075000Z
+DTEND:20270313T083000Z
+SUMMARY:MotoGP · GP Katar · Qualifying (Zeit geschätzt)
+LOCATION:Katar
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r02-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270313T120000Z
+DTEND:20270313T124500Z
+SUMMARY:MotoGP · GP Katar · Sprint (Zeit geschätzt)
+LOCATION:Katar
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r02-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270314T170000Z
+DTEND:20270314T180000Z
+SUMMARY:MotoGP · GP Katar · Rennen (Zeit geschätzt)
+LOCATION:Katar
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r03-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270403T135000Z
+DTEND:20270403T143000Z
+SUMMARY:MotoGP · GP Brasilien · Qualifying (Zeit geschätzt)
+LOCATION:Brasilien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r03-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270403T180000Z
+DTEND:20270403T184500Z
+SUMMARY:MotoGP · GP Brasilien · Sprint (Zeit geschätzt)
+LOCATION:Brasilien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r03-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270404T180000Z
+DTEND:20270404T190000Z
+SUMMARY:MotoGP · GP Brasilien · Rennen (Zeit geschätzt)
+LOCATION:Brasilien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r04-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270410T135000Z
+DTEND:20270410T143000Z
+SUMMARY:MotoGP · GP Argentinien · Qualifying (Zeit geschätzt)
+LOCATION:Argentinien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r04-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270410T180000Z
+DTEND:20270410T184500Z
+SUMMARY:MotoGP · GP Argentinien · Sprint (Zeit geschätzt)
+LOCATION:Argentinien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r04-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270411T180000Z
+DTEND:20270411T190000Z
+SUMMARY:MotoGP · GP Argentinien · Rennen (Zeit geschätzt)
+LOCATION:Argentinien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r05-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270424T155000Z
+DTEND:20270424T163000Z
+SUMMARY:MotoGP · GP USA (Austin) · Qualifying (Zeit geschätzt)
+LOCATION:USA (Austin)
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r05-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270424T200000Z
+DTEND:20270424T204500Z
+SUMMARY:MotoGP · GP USA (Austin) · Sprint (Zeit geschätzt)
+LOCATION:USA (Austin)
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r05-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270425T190000Z
+DTEND:20270425T200000Z
+SUMMARY:MotoGP · GP USA (Austin) · Rennen (Zeit geschätzt)
+LOCATION:USA (Austin)
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r06-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270508T085000Z
+DTEND:20270508T093000Z
+SUMMARY:MotoGP · GP Jerez · Qualifying (Zeit geschätzt)
+LOCATION:Jerez
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r06-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270508T130000Z
+DTEND:20270508T134500Z
+SUMMARY:MotoGP · GP Jerez · Sprint (Zeit geschätzt)
+LOCATION:Jerez
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r06-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270509T120000Z
+DTEND:20270509T130000Z
+SUMMARY:MotoGP · GP Jerez · Rennen (Zeit geschätzt)
+LOCATION:Jerez
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r07-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270515T085000Z
+DTEND:20270515T093000Z
+SUMMARY:MotoGP · GP Le Mans · Qualifying (Zeit geschätzt)
+LOCATION:Le Mans
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r07-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270515T130000Z
+DTEND:20270515T134500Z
+SUMMARY:MotoGP · GP Le Mans · Sprint (Zeit geschätzt)
+LOCATION:Le Mans
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r07-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270516T120000Z
+DTEND:20270516T130000Z
+SUMMARY:MotoGP · GP Le Mans · Rennen (Zeit geschätzt)
+LOCATION:Le Mans
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r08-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270529T085000Z
+DTEND:20270529T093000Z
+SUMMARY:MotoGP · GP Mugello · Qualifying (Zeit geschätzt)
+LOCATION:Mugello
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r08-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270529T130000Z
+DTEND:20270529T134500Z
+SUMMARY:MotoGP · GP Mugello · Sprint (Zeit geschätzt)
+LOCATION:Mugello
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r08-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270530T120000Z
+DTEND:20270530T130000Z
+SUMMARY:MotoGP · GP Mugello · Rennen (Zeit geschätzt)
+LOCATION:Mugello
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r09-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270612T085000Z
+DTEND:20270612T093000Z
+SUMMARY:MotoGP · GP Barcelona · Qualifying (Zeit geschätzt)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r09-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270612T130000Z
+DTEND:20270612T134500Z
+SUMMARY:MotoGP · GP Barcelona · Sprint (Zeit geschätzt)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r09-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270613T120000Z
+DTEND:20270613T130000Z
+SUMMARY:MotoGP · GP Barcelona · Rennen (Zeit geschätzt)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r10-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270626T085000Z
+DTEND:20270626T093000Z
+SUMMARY:MotoGP · GP Assen · Qualifying (Zeit geschätzt)
+LOCATION:Assen
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r10-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270626T130000Z
+DTEND:20270626T134500Z
+SUMMARY:MotoGP · GP Assen · Sprint (Zeit geschätzt)
+LOCATION:Assen
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r10-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270627T120000Z
+DTEND:20270627T130000Z
+SUMMARY:MotoGP · GP Assen · Rennen (Zeit geschätzt)
+LOCATION:Assen
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r11-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270710T085000Z
+DTEND:20270710T093000Z
+SUMMARY:MotoGP · GP Sachsenring · Qualifying (Zeit geschätzt)
+LOCATION:Sachsenring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r11-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270710T130000Z
+DTEND:20270710T134500Z
+SUMMARY:MotoGP · GP Sachsenring · Sprint (Zeit geschätzt)
+LOCATION:Sachsenring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r11-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270711T120000Z
+DTEND:20270711T130000Z
+SUMMARY:MotoGP · GP Sachsenring · Rennen (Zeit geschätzt)
+LOCATION:Sachsenring
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r12-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270717T085000Z
+DTEND:20270717T093000Z
+SUMMARY:MotoGP · GP Brünn · Qualifying (Zeit geschätzt)
+LOCATION:Brünn
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r12-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270717T130000Z
+DTEND:20270717T134500Z
+SUMMARY:MotoGP · GP Brünn · Sprint (Zeit geschätzt)
+LOCATION:Brünn
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r12-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270718T120000Z
+DTEND:20270718T130000Z
+SUMMARY:MotoGP · GP Brünn · Rennen (Zeit geschätzt)
+LOCATION:Brünn
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r13-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270814T095000Z
+DTEND:20270814T103000Z
+SUMMARY:MotoGP · GP Silverstone · Qualifying (Zeit geschätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r13-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270814T140000Z
+DTEND:20270814T144500Z
+SUMMARY:MotoGP · GP Silverstone · Sprint (Zeit geschätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r13-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270815T120000Z
+DTEND:20270815T130000Z
+SUMMARY:MotoGP · GP Silverstone · Rennen (Zeit geschätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r14-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270828T085000Z
+DTEND:20270828T093000Z
+SUMMARY:MotoGP · GP Österreich · Qualifying (Zeit geschätzt)
+LOCATION:Österreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r14-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270828T130000Z
+DTEND:20270828T134500Z
+SUMMARY:MotoGP · GP Österreich · Sprint (Zeit geschätzt)
+LOCATION:Österreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r14-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270829T120000Z
+DTEND:20270829T130000Z
+SUMMARY:MotoGP · GP Österreich · Rennen (Zeit geschätzt)
+LOCATION:Österreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r15-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270911T085000Z
+DTEND:20270911T093000Z
+SUMMARY:MotoGP · GP Misano · Qualifying (Zeit geschätzt)
+LOCATION:Misano
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r15-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270911T130000Z
+DTEND:20270911T134500Z
+SUMMARY:MotoGP · GP Misano · Sprint (Zeit geschätzt)
+LOCATION:Misano
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r15-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270912T120000Z
+DTEND:20270912T130000Z
+SUMMARY:MotoGP · GP Misano · Rennen (Zeit geschätzt)
+LOCATION:Misano
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r16-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270918T085000Z
+DTEND:20270918T093000Z
+SUMMARY:MotoGP · GP Aragón · Qualifying (Zeit geschätzt)
+LOCATION:Aragón
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r16-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270918T130000Z
+DTEND:20270918T134500Z
+SUMMARY:MotoGP · GP Aragón · Sprint (Zeit geschätzt)
+LOCATION:Aragón
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r16-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270919T120000Z
+DTEND:20270919T130000Z
+SUMMARY:MotoGP · GP Aragón · Rennen (Zeit geschätzt)
+LOCATION:Aragón
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r17-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271002T095000Z
+DTEND:20271002T103000Z
+SUMMARY:MotoGP · GP Portugal · Qualifying (Zeit geschätzt)
+LOCATION:Portugal
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r17-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271002T140000Z
+DTEND:20271002T144500Z
+SUMMARY:MotoGP · GP Portugal · Sprint (Zeit geschätzt)
+LOCATION:Portugal
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r17-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271003T120000Z
+DTEND:20271003T130000Z
+SUMMARY:MotoGP · GP Portugal · Rennen (Zeit geschätzt)
+LOCATION:Portugal
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r18-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271016T015000Z
+DTEND:20271016T023000Z
+SUMMARY:MotoGP · GP Japan · Qualifying (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r18-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271016T060000Z
+DTEND:20271016T064500Z
+SUMMARY:MotoGP · GP Japan · Sprint (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r18-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271017T050000Z
+DTEND:20271017T060000Z
+SUMMARY:MotoGP · GP Japan · Rennen (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r19-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271023T025000Z
+DTEND:20271023T033000Z
+SUMMARY:MotoGP · GP Malaysia · Qualifying (Zeit geschätzt)
+LOCATION:Malaysia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r19-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271023T070000Z
+DTEND:20271023T074500Z
+SUMMARY:MotoGP · GP Malaysia · Sprint (Zeit geschätzt)
+LOCATION:Malaysia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r19-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271024T070000Z
+DTEND:20271024T080000Z
+SUMMARY:MotoGP · GP Malaysia · Rennen (Zeit geschätzt)
+LOCATION:Malaysia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r20-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271030T025000Z
+DTEND:20271030T033000Z
+SUMMARY:MotoGP · GP Indonesien · Qualifying (Zeit geschätzt)
+LOCATION:Indonesien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r20-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271030T070000Z
+DTEND:20271030T074500Z
+SUMMARY:MotoGP · GP Indonesien · Sprint (Zeit geschätzt)
+LOCATION:Indonesien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r20-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271031T070000Z
+DTEND:20271031T080000Z
+SUMMARY:MotoGP · GP Indonesien · Rennen (Zeit geschätzt)
+LOCATION:Indonesien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r21-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271113T002000Z
+DTEND:20271113T010000Z
+SUMMARY:MotoGP · GP Australien · Qualifying (Zeit geschätzt)
+LOCATION:Australien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r21-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271113T043000Z
+DTEND:20271113T051500Z
+SUMMARY:MotoGP · GP Australien · Sprint (Zeit geschätzt)
+LOCATION:Australien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r21-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271114T033000Z
+DTEND:20271114T043000Z
+SUMMARY:MotoGP · GP Australien · Rennen (Zeit geschätzt)
+LOCATION:Australien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r22-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271127T095000Z
+DTEND:20271127T103000Z
+SUMMARY:MotoGP · GP Valencia · Qualifying (Zeit geschätzt)
+LOCATION:Valencia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r22-sprint@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271127T140000Z
+DTEND:20271127T144500Z
+SUMMARY:MotoGP · GP Valencia · Sprint (Zeit geschätzt)
+LOCATION:Valencia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:motogp-2027-r22-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271128T130000Z
+DTEND:20271128T140000Z
+SUMMARY:MotoGP · GP Valencia · Rennen (Zeit geschätzt)
+LOCATION:Valencia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

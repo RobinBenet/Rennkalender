@@ -1,0 +1,687 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rallye-WM
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wrc-2027-r01-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270122T070000Z
+DTEND:20270122T170000Z
+SUMMARY:Rallye-WM · Rallye Monte-Carlo · Etappe Freitag (Zeit geschätz
+ t)
+LOCATION:Monaco / Frankreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r01-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270123T070000Z
+DTEND:20270123T170000Z
+SUMMARY:Rallye-WM · Rallye Monte-Carlo · Etappe Samstag (Zeit geschätz
+ t)
+LOCATION:Monaco / Frankreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r01-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270124T070000Z
+DTEND:20270124T110000Z
+SUMMARY:Rallye-WM · Rallye Monte-Carlo · Etappe Sonntag (Zeit geschätz
+ t)
+LOCATION:Monaco / Frankreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r01-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270124T121500Z
+DTEND:20270124T131500Z
+SUMMARY:Rallye-WM · Rallye Monte-Carlo · Power Stage (Zeit geschätzt)
+LOCATION:Monaco / Frankreich
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r02-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270219T070000Z
+DTEND:20270219T170000Z
+SUMMARY:Rallye-WM · Rallye Schweden · Etappe Freitag (Zeit geschätzt)
+LOCATION:Schweden
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r02-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270220T070000Z
+DTEND:20270220T170000Z
+SUMMARY:Rallye-WM · Rallye Schweden · Etappe Samstag (Zeit geschätzt)
+LOCATION:Schweden
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r02-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270221T070000Z
+DTEND:20270221T110000Z
+SUMMARY:Rallye-WM · Rallye Schweden · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Schweden
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r02-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270221T121500Z
+DTEND:20270221T131500Z
+SUMMARY:Rallye-WM · Rallye Schweden · Power Stage (Zeit geschätzt)
+LOCATION:Schweden
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r03-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270319T050000Z
+DTEND:20270319T150000Z
+SUMMARY:Rallye-WM · Safari-Rallye Kenia · Etappe Freitag (Zeit geschät
+ zt)
+LOCATION:Kenia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r03-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270320T050000Z
+DTEND:20270320T150000Z
+SUMMARY:Rallye-WM · Safari-Rallye Kenia · Etappe Samstag (Zeit geschät
+ zt)
+LOCATION:Kenia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r03-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270321T050000Z
+DTEND:20270321T090000Z
+SUMMARY:Rallye-WM · Safari-Rallye Kenia · Etappe Sonntag (Zeit geschät
+ zt)
+LOCATION:Kenia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r03-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270321T101500Z
+DTEND:20270321T111500Z
+SUMMARY:Rallye-WM · Safari-Rallye Kenia · Power Stage (Zeit geschätzt)
+LOCATION:Kenia
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r04-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270409T060000Z
+DTEND:20270409T160000Z
+SUMMARY:Rallye-WM · Rallye Kroatien · Etappe Freitag (Zeit geschätzt)
+LOCATION:Kroatien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r04-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270410T060000Z
+DTEND:20270410T160000Z
+SUMMARY:Rallye-WM · Rallye Kroatien · Etappe Samstag (Zeit geschätzt)
+LOCATION:Kroatien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r04-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270411T060000Z
+DTEND:20270411T100000Z
+SUMMARY:Rallye-WM · Rallye Kroatien · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Kroatien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r04-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270411T111500Z
+DTEND:20270411T121500Z
+SUMMARY:Rallye-WM · Rallye Kroatien · Power Stage (Zeit geschätzt)
+LOCATION:Kroatien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r05-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270507T070000Z
+DTEND:20270507T170000Z
+SUMMARY:Rallye-WM · Rallye Islas Canarias · Etappe Freitag (Zeit gesch
+ ätzt)
+LOCATION:Kanaren
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r05-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270508T070000Z
+DTEND:20270508T170000Z
+SUMMARY:Rallye-WM · Rallye Islas Canarias · Etappe Samstag (Zeit gesch
+ ätzt)
+LOCATION:Kanaren
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r05-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270509T070000Z
+DTEND:20270509T110000Z
+SUMMARY:Rallye-WM · Rallye Islas Canarias · Etappe Sonntag (Zeit gesch
+ ätzt)
+LOCATION:Kanaren
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r05-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270509T121500Z
+DTEND:20270509T131500Z
+SUMMARY:Rallye-WM · Rallye Islas Canarias · Power Stage (Zeit geschätz
+ t)
+LOCATION:Kanaren
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r06-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270603T230000Z
+DTEND:20270604T090000Z
+SUMMARY:Rallye-WM · Rallye Japan · Etappe Freitag (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r06-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270604T230000Z
+DTEND:20270605T090000Z
+SUMMARY:Rallye-WM · Rallye Japan · Etappe Samstag (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r06-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270605T230000Z
+DTEND:20270606T030000Z
+SUMMARY:Rallye-WM · Rallye Japan · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r06-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270606T041500Z
+DTEND:20270606T051500Z
+SUMMARY:Rallye-WM · Rallye Japan · Power Stage (Zeit geschätzt)
+LOCATION:Japan
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r07-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270625T050000Z
+DTEND:20270625T150000Z
+SUMMARY:Rallye-WM · Akropolis-Rallye · Etappe Freitag (Zeit geschätzt)
+LOCATION:Griechenland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r07-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270626T050000Z
+DTEND:20270626T150000Z
+SUMMARY:Rallye-WM · Akropolis-Rallye · Etappe Samstag (Zeit geschätzt)
+LOCATION:Griechenland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r07-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270627T050000Z
+DTEND:20270627T090000Z
+SUMMARY:Rallye-WM · Akropolis-Rallye · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Griechenland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r07-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270627T101500Z
+DTEND:20270627T111500Z
+SUMMARY:Rallye-WM · Akropolis-Rallye · Power Stage (Zeit geschätzt)
+LOCATION:Griechenland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r08-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270709T060000Z
+DTEND:20270709T160000Z
+SUMMARY:Rallye-WM · Rallye Italien · Etappe Freitag (Zeit geschätzt)
+LOCATION:Rom / Latium
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r08-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270710T060000Z
+DTEND:20270710T160000Z
+SUMMARY:Rallye-WM · Rallye Italien · Etappe Samstag (Zeit geschätzt)
+LOCATION:Rom / Latium
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r08-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270711T060000Z
+DTEND:20270711T100000Z
+SUMMARY:Rallye-WM · Rallye Italien · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Rom / Latium
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r08-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270711T111500Z
+DTEND:20270711T121500Z
+SUMMARY:Rallye-WM · Rallye Italien · Power Stage (Zeit geschätzt)
+LOCATION:Rom / Latium
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r09-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270723T050000Z
+DTEND:20270723T150000Z
+SUMMARY:Rallye-WM · Rallye Estland · Etappe Freitag (Zeit geschätzt)
+LOCATION:Estland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r09-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270724T050000Z
+DTEND:20270724T150000Z
+SUMMARY:Rallye-WM · Rallye Estland · Etappe Samstag (Zeit geschätzt)
+LOCATION:Estland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r09-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270725T050000Z
+DTEND:20270725T090000Z
+SUMMARY:Rallye-WM · Rallye Estland · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Estland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r09-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270725T101500Z
+DTEND:20270725T111500Z
+SUMMARY:Rallye-WM · Rallye Estland · Power Stage (Zeit geschätzt)
+LOCATION:Estland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r10-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270730T050000Z
+DTEND:20270730T150000Z
+SUMMARY:Rallye-WM · Rallye Finnland · Etappe Freitag (Zeit geschätzt)
+LOCATION:Finnland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r10-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270731T050000Z
+DTEND:20270731T150000Z
+SUMMARY:Rallye-WM · Rallye Finnland · Etappe Samstag (Zeit geschätzt)
+LOCATION:Finnland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r10-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270801T050000Z
+DTEND:20270801T090000Z
+SUMMARY:Rallye-WM · Rallye Finnland · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Finnland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r10-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270801T101500Z
+DTEND:20270801T111500Z
+SUMMARY:Rallye-WM · Rallye Finnland · Power Stage (Zeit geschätzt)
+LOCATION:Finnland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r11-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270827T130000Z
+DTEND:20270827T230000Z
+SUMMARY:Rallye-WM · Rallye USA · Etappe Freitag (Zeit geschätzt)
+LOCATION:USA
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r11-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270828T130000Z
+DTEND:20270828T230000Z
+SUMMARY:Rallye-WM · Rallye USA · Etappe Samstag (Zeit geschätzt)
+LOCATION:USA
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r11-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270829T130000Z
+DTEND:20270829T170000Z
+SUMMARY:Rallye-WM · Rallye USA · Etappe Sonntag (Zeit geschätzt)
+LOCATION:USA
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r11-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270829T181500Z
+DTEND:20270829T191500Z
+SUMMARY:Rallye-WM · Rallye USA · Power Stage (Zeit geschätzt)
+LOCATION:USA
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r12-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271001T070000Z
+DTEND:20271001T170000Z
+SUMMARY:Rallye-WM · Rallye Schottland · Etappe Freitag (Zeit geschätzt
+ )
+LOCATION:Schottland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r12-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271002T070000Z
+DTEND:20271002T170000Z
+SUMMARY:Rallye-WM · Rallye Schottland · Etappe Samstag (Zeit geschätzt
+ )
+LOCATION:Schottland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r12-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271003T070000Z
+DTEND:20271003T110000Z
+SUMMARY:Rallye-WM · Rallye Schottland · Etappe Sonntag (Zeit geschätzt
+ )
+LOCATION:Schottland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r12-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271003T121500Z
+DTEND:20271003T131500Z
+SUMMARY:Rallye-WM · Rallye Schottland · Power Stage (Zeit geschätzt)
+LOCATION:Schottland
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r13-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271022T110000Z
+DTEND:20271022T210000Z
+SUMMARY:Rallye-WM · Rallye Paraguay · Etappe Freitag (Zeit geschätzt)
+LOCATION:Paraguay
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r13-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271023T110000Z
+DTEND:20271023T210000Z
+SUMMARY:Rallye-WM · Rallye Paraguay · Etappe Samstag (Zeit geschätzt)
+LOCATION:Paraguay
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r13-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271024T110000Z
+DTEND:20271024T150000Z
+SUMMARY:Rallye-WM · Rallye Paraguay · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Paraguay
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r13-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271024T161500Z
+DTEND:20271024T171500Z
+SUMMARY:Rallye-WM · Rallye Paraguay · Power Stage (Zeit geschätzt)
+LOCATION:Paraguay
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r14-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271105T110000Z
+DTEND:20271105T210000Z
+SUMMARY:Rallye-WM · Rallye Chile · Etappe Freitag (Zeit geschätzt)
+LOCATION:Chile
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r14-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271106T110000Z
+DTEND:20271106T210000Z
+SUMMARY:Rallye-WM · Rallye Chile · Etappe Samstag (Zeit geschätzt)
+LOCATION:Chile
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r14-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271107T110000Z
+DTEND:20271107T150000Z
+SUMMARY:Rallye-WM · Rallye Chile · Etappe Sonntag (Zeit geschätzt)
+LOCATION:Chile
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r14-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271107T161500Z
+DTEND:20271107T171500Z
+SUMMARY:Rallye-WM · Rallye Chile · Power Stage (Zeit geschätzt)
+LOCATION:Chile
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r15-fri@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271126T050000Z
+DTEND:20271126T150000Z
+SUMMARY:Rallye-WM · Rallye Saudi-Arabien · Etappe Freitag (Zeit geschä
+ tzt)
+LOCATION:Saudi-Arabien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r15-sat@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271127T050000Z
+DTEND:20271127T150000Z
+SUMMARY:Rallye-WM · Rallye Saudi-Arabien · Etappe Samstag (Zeit geschä
+ tzt)
+LOCATION:Saudi-Arabien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r15-sun@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271128T050000Z
+DTEND:20271128T090000Z
+SUMMARY:Rallye-WM · Rallye Saudi-Arabien · Etappe Sonntag (Zeit geschä
+ tzt)
+LOCATION:Saudi-Arabien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wrc-2027-r15-ps@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271128T101500Z
+DTEND:20271128T111500Z
+SUMMARY:Rallye-WM · Rallye Saudi-Arabien · Power Stage (Zeit geschätzt
+ )
+LOCATION:Saudi-Arabien
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

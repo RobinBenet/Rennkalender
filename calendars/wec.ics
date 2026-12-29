@@ -1,0 +1,219 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WEC
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:wec-2027-r1-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270326T120000Z
+DTEND:20270326T130000Z
+SUMMARY:WEC · Qatar 1812 km · Qualifying (Zeit geschätzt)
+LOCATION:Lusail
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r1-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270327T100000Z
+DTEND:20270327T200000Z
+SUMMARY:WEC · Qatar 1812 km · Rennen (Zeit geschätzt)
+LOCATION:Lusail
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r2-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270410T130000Z
+DTEND:20270410T140000Z
+SUMMARY:WEC · 6h Imola · Qualifying (Zeit geschätzt)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r2-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270411T110000Z
+DTEND:20270411T170000Z
+SUMMARY:WEC · 6h Imola · Rennen (Zeit geschätzt)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r3-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270424T140000Z
+DTEND:20270424T150000Z
+SUMMARY:WEC · 6h Silverstone · Qualifying (Zeit geschätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r3-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270425T113000Z
+DTEND:20270425T173000Z
+SUMMARY:WEC · 6h Silverstone · Rennen (Zeit geschätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r4-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270514T130000Z
+DTEND:20270514T140000Z
+SUMMARY:WEC · 6h Spa · Qualifying (Zeit geschätzt)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r4-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270515T120000Z
+DTEND:20270515T180000Z
+SUMMARY:WEC · 6h Spa · Rennen (Zeit geschätzt)
+LOCATION:Spa-Francorchamps
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r6-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270710T180000Z
+DTEND:20270710T190000Z
+SUMMARY:WEC · 6h São Paulo · Qualifying (Zeit geschätzt)
+LOCATION:Interlagos
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r6-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270711T143000Z
+DTEND:20270711T203000Z
+SUMMARY:WEC · 6h São Paulo · Rennen (Zeit geschätzt)
+LOCATION:Interlagos
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r7-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270911T200000Z
+DTEND:20270911T210000Z
+SUMMARY:WEC · Lone Star Le Mans · Qualifying (Zeit geschätzt)
+LOCATION:Circuit of the Americas
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r7-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270912T180000Z
+DTEND:20270913T000000Z
+SUMMARY:WEC · Lone Star Le Mans · Rennen (Zeit geschätzt)
+LOCATION:Circuit of the Americas
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r8-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270925T060000Z
+DTEND:20270925T070000Z
+SUMMARY:WEC · 6h Fuji · Qualifying (Zeit geschätzt)
+LOCATION:Fuji Speedway
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r8-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270926T020000Z
+DTEND:20270926T080000Z
+SUMMARY:WEC · 6h Fuji · Rennen (Zeit geschätzt)
+LOCATION:Fuji Speedway
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r9-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271105T120000Z
+DTEND:20271105T130000Z
+SUMMARY:WEC · 8h Bahrain · Qualifying (Zeit geschätzt)
+LOCATION:Sakhir
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r9-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271106T110000Z
+DTEND:20271106T190000Z
+SUMMARY:WEC · 8h Bahrain · Rennen (Zeit geschätzt)
+LOCATION:Sakhir
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r5-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270609T164500Z
+DTEND:20270609T174500Z
+SUMMARY:WEC · 24h Le Mans · Qualifying (Zeit geschätzt)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r5-hp@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270610T180000Z
+DTEND:20270610T190000Z
+SUMMARY:WEC · 24h Le Mans · Hyperpole (Zeit geschätzt)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wec-2027-r5-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270612T140000Z
+DTEND:20270613T140000Z
+SUMMARY:WEC · 24h Le Mans · Rennen (24h) (Zeit geschätzt)
+LOCATION:Circuit de la Sarthe
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

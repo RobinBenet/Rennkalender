@@ -1,0 +1,188 @@
+{
+ "name": "GT2 European Series",
+ "sources": [
+  "https://www.gt2europeanseries.com/calendar"
+ ],
+ "events": [
+  {
+   "key": "r1",
+   "name": "Paul Ricard",
+   "location": "Paul Ricard",
+   "tz": "Europe/Paris",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-04-17T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-04-17T15:00",
+     "minutes": 50,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-04-18T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-04-18T12:00",
+     "minutes": 50,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "name": "Imola",
+   "location": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-05-22T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-05-22T15:00",
+     "minutes": 50,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-05-23T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-05-23T12:00",
+     "minutes": 50,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "name": "Misano",
+   "location": "Misano",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-07-17T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-07-17T15:00",
+     "minutes": 50,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-07-18T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-07-18T12:00",
+     "minutes": 50,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "name": "Nürburgring",
+   "location": "Nürburgring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-08-28T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-08-28T15:00",
+     "minutes": 50,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-08-29T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-08-29T12:00",
+     "minutes": 50,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "name": "Hungaroring",
+   "location": "Hungaroring",
+   "tz": "Europe/Budapest",
+   "sessions": [
+    {
+     "key": "q1",
+     "label": "Qualifying 1",
+     "start": "2027-10-02T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-10-02T15:00",
+     "minutes": 50,
+     "estimated": true
+    },
+    {
+     "key": "q2",
+     "label": "Qualifying 2",
+     "start": "2027-10-03T09:30",
+     "minutes": 20,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-10-03T12:00",
+     "minutes": 50,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

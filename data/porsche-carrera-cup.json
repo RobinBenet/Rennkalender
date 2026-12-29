@@ -1,0 +1,241 @@
+{
+ "name": "Porsche Carrera Cup Deutschland",
+ "sources": [
+  "https://norisring.de/2027-porsche-cup-deutschland/",
+  "https://www.adac-motorsport.de/porsche-carrera-cup-deutschland/termine/"
+ ],
+ "events": [
+  {
+   "key": "r1",
+   "name": "Imola",
+   "location": "Imola",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-09T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-04-10T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-04-11T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r2",
+   "name": "Red Bull Ring",
+   "location": "Red Bull Ring",
+   "tz": "Europe/Vienna",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-04-23T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-04-24T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-04-25T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r3",
+   "name": "Norisring",
+   "location": "Norisring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-07-02T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-07-03T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-07-04T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r4",
+   "name": "Zandvoort",
+   "location": "Zandvoort",
+   "tz": "Europe/Amsterdam",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-06T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-08-07T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-08-08T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r5",
+   "name": "Nürburgring",
+   "location": "Nürburgring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-08-20T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-08-21T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-08-22T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r6",
+   "name": "Monza",
+   "location": "Monza",
+   "tz": "Europe/Rome",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-17T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-09-18T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-09-19T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r7",
+   "name": "Sachsenring",
+   "location": "Sachsenring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-09-24T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-09-25T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-09-26T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "r8",
+   "name": "Hockenheim",
+   "location": "Hockenheim",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-10-08T16:40",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-10-09T10:50",
+     "minutes": 35,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-10-10T12:30",
+     "minutes": 35,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}

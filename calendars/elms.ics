@@ -1,0 +1,151 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rennkalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:European Le Mans Series
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:elms-2027-r1-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270313T133000Z
+DTEND:20270313T143000Z
+SUMMARY:European Le Mans Series · 4h Barcelona · Qualifying (Zeit gesch
+ ätzt)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r1-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270314T110000Z
+DTEND:20270314T150000Z
+SUMMARY:European Le Mans Series · 4h Barcelona · Rennen (Zeit geschätz
+ t)
+LOCATION:Barcelona
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r2-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270501T123000Z
+DTEND:20270501T133000Z
+SUMMARY:European Le Mans Series · 4h Le Castellet · Qualifying (Zeit ge
+ schätzt)
+LOCATION:Le Castellet
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r2-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270502T100000Z
+DTEND:20270502T140000Z
+SUMMARY:European Le Mans Series · 4h Le Castellet · Rennen (Zeit gesch
+ ätzt)
+LOCATION:Le Castellet
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r3-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270703T123000Z
+DTEND:20270703T133000Z
+SUMMARY:European Le Mans Series · 4h Imola · Qualifying (Zeit geschätz
+ t)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r3-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270704T100000Z
+DTEND:20270704T140000Z
+SUMMARY:European Le Mans Series · 4h Imola · Rennen (Zeit geschätzt)
+LOCATION:Imola
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r4-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270821T123000Z
+DTEND:20270821T133000Z
+SUMMARY:European Le Mans Series · 4h Spa · Qualifying (Zeit geschätzt)
+LOCATION:Spa
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r4-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270822T100000Z
+DTEND:20270822T140000Z
+SUMMARY:European Le Mans Series · 4h Spa · Rennen (Zeit geschätzt)
+LOCATION:Spa
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r5-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270904T133000Z
+DTEND:20270904T143000Z
+SUMMARY:European Le Mans Series · 4h Silverstone · Qualifying (Zeit ges
+ chätzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r5-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20270905T110000Z
+DTEND:20270905T150000Z
+SUMMARY:European Le Mans Series · 4h Silverstone · Rennen (Zeit geschä
+ tzt)
+LOCATION:Silverstone
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r6-q@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271015T133000Z
+DTEND:20271015T143000Z
+SUMMARY:European Le Mans Series · 4h Portimão · Qualifying (Zeit gesch
+ ätzt)
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elms-2027-r6-race@rennkalender
+DTSTAMP:20261229T171739Z
+DTSTART:20271016T110000Z
+DTEND:20271016T150000Z
+SUMMARY:European Le Mans Series · 4h Portimão · Rennen (Zeit geschätz
+ t)
+LOCATION:Portimão
+DESCRIPTION:Die Uhrzeit ist eine Schätzung\, noch kein offizieller Zeitp
+ lan.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

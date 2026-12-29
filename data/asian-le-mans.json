@@ -1,0 +1,66 @@
+{
+ "name": "Asian Le Mans Series",
+ "sources": [
+  "https://www.pitdebrief.com/post/asian-le-mans-series-moves-to-europe-as-winter-le-mans-series-for-2026-27/"
+ ],
+ "events": [
+  {
+   "key": "jerez",
+   "name": "4h Jerez",
+   "location": "Jerez",
+   "tz": "Europe/Madrid",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-01-16T09:30",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-01-16T13:30",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-01-17T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
+  {
+   "key": "portimao",
+   "name": "4h Portimão",
+   "location": "Portimão",
+   "tz": "Europe/Lisbon",
+   "sessions": [
+    {
+     "key": "q",
+     "label": "Qualifying",
+     "start": "2027-02-20T09:30",
+     "minutes": 45,
+     "estimated": true
+    },
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-02-20T13:30",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-02-21T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  }
+ ]
+}
