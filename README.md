@@ -2,33 +2,89 @@
 
 Abo-Kalender für Apple Kalender: eine Datei pro Serie, Qualifyings und Rennen ohne Trainings (bei Rallyes die Etappen).
 
-**Uhrzeiten:** Termine mit „(Zeit geschätzt)“ haben noch keinen offiziellen Zeitplan. Die Formel-1-Zeiten
-stammen aus [sportstimes/f1](https://github.com/sportstimes/f1) (MIT-Lizenz, siehe `LICENSE-sportstimes`).
+## Abonnieren
 
-## Abo-Links
+Mac: Kalender → Ablage → Neues Kalenderabonnement, Adresse einfügen, als Ort **iCloud** wählen.
+iPhone: Kalender → Kalender → Hinzufügen → Kalenderabo hinzufügen.
+Der Kalender „Klassiker“ wiederholt Termine aus den Serien und ist optional.
 
-In Apple Kalender: Ablage → Neues Kalenderabonnement (iPhone: Kalender → Kalender → Kalenderabo hinzufügen), dann Basis + Dateiname einfügen.
-Basis: `https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/`
+**Formel 1**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/formel-1.ics
+```
+**WEC**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/wec.ics
+```
+**IMSA**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/imsa.ics
+```
+**DTM**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/dtm.ics
+```
+**Rallye-WM**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/wrc.ics
+```
+**Rallye Dakar**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/dakar.ics
+```
+**MotoGP**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/motogp.ics
+```
+**Porsche Carrera Cup Deutschland**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/porsche-carrera-cup.ics
+```
+**Porsche Sprint Challenge Deutschland**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/porsche-sprint-challenge.ics
+```
+**GT World Challenge Europe**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/gtwc-europe.ics
+```
+**GT2 European Series**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/gt2-europe.ics
+```
+**Intercontinental GT Challenge**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/igtc.ics
+```
+**European Le Mans Series**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/elms.ics
+```
+**Michelin Le Mans Cup**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/le-mans-cup.ics
+```
+**Asian Le Mans Series**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/asian-le-mans.ics
+```
+**Nürburgring Langstrecken-Serie**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/nls.ics
+```
+**24h Nürburgring**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/24h-nuerburgring.ics
+```
+**Klassiker & Einzelevents**
+```
+https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/klassiker.ics
+```
 
-| Kalender | Datei |
-|---|---|
-| WEC | `wec.ics` |
-| IMSA | `imsa.ics` |
-| DTM | `dtm.ics` |
-| Formel 1 | `formel-1.ics` |
-| MotoGP | `motogp.ics` |
-| European Le Mans Series | `elms.ics` |
-| Asian Le Mans Series | `asian-le-mans.ics` |
-| Michelin Le Mans Cup | `le-mans-cup.ics` |
-| GT World Challenge Europe | `gtwc-europe.ics` |
-| Intercontinental GT Challenge | `igtc.ics` |
-| Nürburgring Langstrecken-Serie | `nls.ics` |
-| 24h Nürburgring | `24h-nuerburgring.ics` |
-| GT2 European Series | `gt2-europe.ics` |
-| Porsche Carrera Cup Deutschland | `porsche-carrera-cup.ics` |
-| Porsche Sprint Challenge Deutschland (Nachfolger des Sports Cup) | `porsche-sprint-challenge.ics` |
-| Rallye-WM | `wrc.ics` |
-| Rallye Dakar | `dakar.ics` |
-| Klassiker & Einzelevents (doppelt sich mit den Serien) | `klassiker.ics` |
+## Hinweise
+
+Termine mit „(Zeit geschätzt)“ haben noch keinen offiziellen Zeitplan. Die Formel-1-Zeiten stammen aus
+[sportstimes/f1](https://github.com/sportstimes/f1) (MIT-Lizenz, siehe `LICENSE-sportstimes`).
+Formel 1 und DTM enthalten im Termin einen Link zum Sender bzw. YouTube-Kanal.
 
 Neu bauen: `python3 build.py`, prüfen: `python3 check.py`

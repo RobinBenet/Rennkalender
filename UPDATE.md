@@ -16,3 +16,5 @@
    erlauben beliebige Jahre; `key` bleibt gleich, die UID enthält das Jahr).
 9. Wenn sich Daten geändert haben: `python3 build.py`, `python3 check.py`, committen, pushen.
    Ohne Änderung nichts committen.
+10. `url` und `info` an den Events (Sender-Links) erhalten. Formel 1: Aufteilung ORF/ServusTV laut
+    https://der.orf.at/unternehmen/aktuell/formel1_fahrplan104.html, für jede neue Saison neu prüfen.
