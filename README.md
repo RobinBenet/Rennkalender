@@ -10,75 +10,75 @@ Der Kalender „Klassiker“ wiederholt Termine aus den Serien und ist optional.
 
 **Formel 1**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/formel-1.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/formel-1.ics
 ```
 **WEC**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/wec.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/wec.ics
 ```
 **IMSA**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/imsa.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/imsa.ics
 ```
 **DTM**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/dtm.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/dtm.ics
 ```
 **Rallye-WM**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/wrc.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/wrc.ics
 ```
 **Rallye Dakar**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/dakar.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/dakar.ics
 ```
 **MotoGP**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/motogp.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/motogp.ics
 ```
 **Porsche Carrera Cup Deutschland**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/porsche-carrera-cup.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/porsche-carrera-cup.ics
 ```
 **Porsche Sprint Challenge Deutschland**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/porsche-sprint-challenge.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/porsche-sprint-challenge.ics
 ```
 **GT World Challenge Europe**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/gtwc-europe.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/gtwc-europe.ics
 ```
 **GT2 European Series**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/gt2-europe.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/gt2-europe.ics
 ```
 **Intercontinental GT Challenge**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/igtc.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/igtc.ics
 ```
 **European Le Mans Series**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/elms.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/elms.ics
 ```
 **Michelin Le Mans Cup**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/le-mans-cup.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/le-mans-cup.ics
 ```
 **Asian Le Mans Series**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/asian-le-mans.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/asian-le-mans.ics
 ```
 **Nürburgring Langstrecken-Serie**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/nls.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/nls.ics
 ```
 **24h Nürburgring**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/24h-nuerburgring.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/24h-nuerburgring.ics
 ```
 **Klassiker & Einzelevents**
 ```
-https://raw.githubusercontent.com/RobinBenet/rennkalender/main/calendars/klassiker.ics
+https://raw.githubusercontent.com/RobinBenet/Rennkalender/main/calendars/klassiker.ics
 ```
 
 ## Hinweise

@@ -18,3 +18,4 @@
    Ohne Änderung nichts committen.
 10. `url` und `info` an den Events (Sender-Links) erhalten. Formel 1: Aufteilung ORF/ServusTV laut
     https://der.orf.at/unternehmen/aktuell/formel1_fahrplan104.html, für jede neue Saison neu prüfen.
+11. 24h-Prolog (02.–04.04.): prüfen, ob es ein Qualifying gibt, und dann ergänzen.

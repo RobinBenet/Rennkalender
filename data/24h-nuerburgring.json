@@ -1,9 +1,32 @@
 {
  "name": "24h Nürburgring",
  "sources": [
-  "https://www.speedweek.com/en/a/sportscar/new-adac-24h-nuerburgring-series-planned-for-the-2027-season"
+  "https://www.speedweek.com/en/a/sportscar/new-adac-24h-nuerburgring-series-planned-for-the-2027-season",
+  "https://f1-insider.com/zweite-nuerburgring-serie-entscheidung-steht-83989/"
  ],
  "events": [
+  {
+   "key": "prolog",
+   "name": "24h-Prolog",
+   "location": "Nürburgring",
+   "tz": "Europe/Berlin",
+   "sessions": [
+    {
+     "key": "race1",
+     "label": "Rennen 1",
+     "start": "2027-04-03T13:00",
+     "minutes": 240,
+     "estimated": true
+    },
+    {
+     "key": "race2",
+     "label": "Rennen 2",
+     "start": "2027-04-04T12:00",
+     "minutes": 240,
+     "estimated": true
+    }
+   ]
+  },
   {
    "key": "qualifiers",
    "name": "24h Qualifiers",
